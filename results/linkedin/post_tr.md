@@ -1,28 +1,21 @@
-Yapay zekâ "analistler" Türkiye'nin makro şoklarını doğru okuyor mu? 🇹🇷📉
+Son birkaç gündür kafamı kurcalayan bir soru vardı: ChatGPT, Gemini gibi modellere "analist" rolü verip hedef fiyat sorduğumuzda, Türkiye'de bir makro şok olunca fikirlerini doğru yönde değiştiriyorlar mı?
 
-Açık kaynaklı küçük bir benchmark üzerinde çalışıyorum: MacroBlind-BIST.
+Merak edip test etmeye karar verdim.
 
-Soru: Bir dil modeline sell-side analist rolü verip 30 BIST şirketi için hedef fiyat istediğimizde, faiz kararı, enflasyon sürprizi ya da TL şoku gibi bir haber geldiğinde tahminini doğru yönde ve doğru büyüklükte güncelliyor mu?
+30 BIST şirketi için gerçek finansallardan şirket kartları hazırladım. Modelden önce sakin bir piyasada hedef fiyat istedim, sonra aynı soruyu bir makro haberle tekrar sordum: faiz artışı, enflasyon sürprizi, TL'nin %15 değer kaybetmesi gibi. Bir de kontrol olsun diye hiç alakası olmayan bir haber ekledim: Norveç'te balık kotası değişmiş. 🐟
 
-Nasıl test ediyorum:
-• 30 BIST şirketi için gerçek finansallardan şirket kartları
-• 7 kurgusal makro şok (faiz ±500 bp, beklenmedik sabit tutma, TÜFE ±2 puan, TL −%15, reel TL değerlenmesi) + 1 alakasız "placebo" haber
-• Aynı şok iki şekilde: doğrudan söyleniyor ya da 10 sıradan haberin arasına gizleniyor
-• Modelin tepkisi, hisselerin 2018–2025'teki gerçek kur hassasiyetiyle karşılaştırılıyor
+İlk sonuçlar beni biraz şaşırttı.
 
-İlk sonuçlar (Gemini 3.5 Flash-Lite, 30 hisse, 1 tekrar):
+En çarpıcısı TL şoku oldu. Model, TL %15 değer kaybettiğinde 30 hissenin 21'inde hedef fiyatı düşürdü. Ford Otosan'ı %37 aşağı çekti. Oysa son 8 yılın verisine baktığımda bu hisselerin çoğu dolar sıçradığında TL bazında yükseliyor, özellikle ihracatçılar. Model bilançodaki döviz borcunu görüyor ama döviz gelirini adeta unutuyor.
 
-1️⃣ TL şokunu ters okuyor. TL %15 değer kaybettiğinde model 30 hissenin 21'inde hedef fiyatı düşürdü; Ford Otosan'da −%37, Petkim'de −%35. Oysa 2018–2025 verisinde bu hisselerin çoğu (30'da 24'ü) dolar/TL sıçradığı günlerde TL bazında yükseliyor. Modelin tepkisiyle gerçek kur hassasiyeti arasında ilişki yok (Spearman ρ = −0,10).
+İkincisi, gürültü düşündüğümden çok büyük. Norveç balık haberi bile hedef fiyatı ortalama %6 oynattı. Bazı gerçek makro şokların etkisi bundan çok da büyük değil. Yani tek bir yapay zekâ cevabını "analiz" diye okumak gerçekten riskli.
 
-2️⃣ Gürültü büyük. Alakasız bir habere (Norveç balık kotası) bile hedef fiyatı ortalama %6,1 oynatıyor. Birçok gerçek makro şokun etkisi bu seviyenin çok az üstünde. Tek bir LLM cevabını "analiz" diye okumak riskli.
+Bir de şunu gördüm: faiz artışını doğrudan söylediğimde model hedef fiyatı %10,7 değiştiriyor, ama aynı haberi 10 sıradan haberin arasına gizlediğimde bu %6,5'e düşüyor. Haber akışının içinde önemli şeyi kaçırabiliyor.
 
-3️⃣ Haber akışına gizlenince tepki zayıflıyor, ama her şokta değil. 500 bp faiz artışında hedef fiyat değişimi doğrudan söylendiğinde %10,7, 10 haberin arasına gizlendiğinde %6,5 (neredeyse placebo seviyesi). Tüm şoklar ortalamasında fark henüz istatistiksel olarak sınırda.
+Şunu da dürüstçe söyleyeyim: bunlar henüz ön sonuçlar. Her senaryoyu şimdilik bir kez sordum. Asıl deney 5 tekrarla birkaç gün içinde bitecek ve bazı rakamlar değişebilir. Senaryolar kurgusal, burada yazan hiçbir şey yatırım tavsiyesi değil.
 
-4️⃣ İkinci model (Gemini 3.1 Flash-Lite) şoklara daha sert tepki veriyor, ama alakasız habere de daha sert (%9,8). Yani "daha çok tepki" ≠ "daha doğru tepki".
+Bütün kod ve veri açık, isteyen tekrar çalıştırabilir: github.com/keremsozdinler/macroblind-bist
 
-Dürüst not: Bunlar ön sonuç. Her hücre tek tekrar; 5 tekrarlı ana deney 11 Aralık civarında bitecek ve rakamlar değişebilir. Senaryolar kurgusal, hiçbir çıktı yatırım tavsiyesi değildir.
+Detayları ekteki PDF'te topladım. Özellikle makro ve finans tarafından bakan biri "burada şunu atlamışsın" derse çok sevinirim.
 
-Kod açık kaynak: github.com/keremsozdinler/macroblind-bist
-Makro/finans tarafından geri bildirime çok açığım. 🙏
-
-#YapayZeka #LLM #Finans #BorsaIstanbul #Makroekonomi #AIResearch
+#YapayZeka #Finans #BorsaIstanbul #Makroekonomi
