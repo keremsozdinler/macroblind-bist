@@ -1,5 +1,5 @@
-"""Preliminary (balanced) analysis: first repetition (rep 0) only, so every ticker has the
-same weight while the 5-rep main run is still in progress.
+"""Preliminary (balanced) analysis: all repetitions that are complete for every ticker, so every
+ticker has the same weight while the 5-rep main run is still in progress.
 
 Run after `python -m macroblind report` (reads results/deltas.csv).
 Outputs: results/preliminary/{summary.json, by_scenario.csv, s6_vs_beta.csv, chart.png}
@@ -18,6 +18,7 @@ from scipy.stats import spearmanr
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+from balanced import balanced, n_reps  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results" / "preliminary"
@@ -47,8 +48,7 @@ def cluster_boot(df: pd.DataFrame, stat, reps: int = 2000, seed: int = 0) -> lis
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     d = pd.read_csv(ROOT / "results" / "deltas.csv")
-    d = d[d["pair_valid"] & (d["mode"] == "fresh") & (d["rep"] == 0)].copy()
-    d["abs"] = d["d_target_pct"].abs()
+    d = balanced(d)
     m = d[d["model_alias"] == MAIN]
     shocks = m[m["scenario"] != "P0"]
 
@@ -58,7 +58,11 @@ def main() -> None:
 
     by_sc = shocks.groupby(["scenario", "condition"])["abs"].mean().unstack().reindex(list(NAMES))
     placebo = m[m["scenario"] == "P0"].groupby("condition")["abs"].mean()
-    s6 = m[(m["scenario"] == "S6") & (m["condition"] == "explicit")].set_index("ticker")
+    s6 = (
+        m[(m["scenario"] == "S6") & (m["condition"] == "explicit")]
+        .groupby("ticker")
+        .agg(d_target_pct=("d_target_pct", "mean"), sector=("sector", "first"))
+    )
     beta = pd.read_csv(ROOT / "results" / "groundtruth" / "beta_fx.csv")
     beta = beta[(beta["window"] == 1) & (~beta["adjusted"])].set_index("ticker")["beta"]
     s6b = s6[["d_target_pct", "sector"]].join(beta, how="inner")
@@ -67,7 +71,7 @@ def main() -> None:
 
     summary = {
         "model": MAIN,
-        "rep": 0,
+        "reps": n_reps(d, MAIN),
         "tickers": int(m["ticker"].nunique()),
         "pairs": int(len(m)),
         "mean_abs_shock_explicit": float(shocks[shocks.condition == "explicit"]["abs"].mean()),
@@ -132,7 +136,8 @@ def main() -> None:
     fig.text(
         0.01,
         0.01,
-        f"Preliminary: gemini-3.5-flash-lite, {summary['tickers']} BIST stocks, 1 repetition, "
+        f"Preliminary: gemini-3.5-flash-lite, {summary['tickers']} BIST stocks, "
+        f"{summary['reps']} repetition(s), "
         "fictional scenarios. Full run (N=5) in progress. Not investment advice.",
         fontsize=6.5,
         color="#6b7280",

@@ -1,6 +1,6 @@
 {
   "model": "flash-lite",
-  "rep": 0,
+  "reps": 1,
   "tickers": 30,
   "pairs": 480,
   "mean_abs_shock_explicit": 10.262809417407642,
@@ -20,7 +20,7 @@
     -0.4627695535873228,
     0.2621964761707914
   ],
-  "s6_exporters_mean_d_target_pct": -17.643834659963694,
+  "s6_exporters_mean_d_target_pct": -17.64383465996369,
   "s6_share_negative_d_target": 0.7,
   "s6_share_positive_beta_fx": 0.8,
   "second_model": {

@@ -17,6 +17,7 @@ from scipy.stats import spearmanr
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+from balanced import balanced, n_reps  # noqa: E402
 from matplotlib.backends.backend_pdf import PdfPages  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -84,8 +85,9 @@ def style(ax):
 
 def main() -> None:
     d = pd.read_csv(ROOT / "results" / "deltas.csv")
-    d = d[d["pair_valid"] & (d["mode"] == "fresh") & (d["rep"] == 0)].copy()
-    d["abs"] = d["d_target_pct"].abs()
+    d = balanced(d)
+    nr = n_reps(d, "flash-lite")
+    nr2 = n_reps(d, "flash-lite-31")
     m = d[d["model_alias"] == "flash-lite"]
     m2 = d[(d["model_alias"] == "flash-lite-31") & (d["condition"] == "explicit")]
     ex = m[m["condition"] == "explicit"]
@@ -123,7 +125,7 @@ def main() -> None:
             0.56,
             [
                 f"{n_t} BIST hissesi · 7 makro şok + 1 placebo",
-                "Gemini 3.5 Flash-Lite · hedef fiyat güncellemeleri",
+                f"Gemini 3.5 Flash-Lite · {nr} tekrar · hedef fiyat güncellemeleri",
                 "",
                 "MacroBlind-BIST — açık kaynak benchmark",
                 "Ön sonuçlar · Aralık 2026",
@@ -274,7 +276,12 @@ def main() -> None:
         ax.set_ylabel("Ortalama |hedef fiyat değişimi| (%)", fontsize=10)
         ax.legend(frameon=False, fontsize=10)
         style(ax)
-        fig.text(0.07, 0.10, "Doğrudan söylenen şoklar, aynı 30 hisse, 1 tekrar.", fontsize=11.5)
+        fig.text(
+            0.07,
+            0.10,
+            f"Doğrudan söylenen şoklar, aynı 30 hisse, {min(nr, nr2)} tekrar.",
+            fontsize=11.5,
+        )
         _save(pdf, fig)
 
         # 7 caveats
@@ -284,8 +291,8 @@ def main() -> None:
             0.07,
             0.84,
             [
-                "• Ön sonuç: her hücre tek tekrar. 5 tekrarlı ana deney",
-                "  11 Aralık civarında bitecek; rakamlar değişebilir.",
+                f"• Ön sonuç: ana model {nr} tekrar, ikinci model {nr2} tekrar.",
+                "  5 tekrarlı ana deney 11 Aralık'ta bitecek; rakamlar değişebilir.",
                 "• Senaryolar kurgusal; modeller gerçek haberlere farklı",
                 "  tepki verebilir.",
                 "• Kur hassasiyeti tahminleri gürültülü, güven aralıkları geniş.",

@@ -10,8 +10,22 @@
 
 ## Abstract
 
-[TODO — write last, after results. ~150 words: question, design (counterfactual macro shocks,
-30 BIST stocks, 8 scenarios, N models), headline findings with CIs, one-line implication.]
+*Draft — numbers are preliminary (one complete repetition, 7 December 2026) and will be
+replaced by the full five-repetition results.*
+
+Large language models are increasingly used as equity-research assistants, but whether they
+update company views correctly after macroeconomic news is largely untested outside the US.
+We build MacroBlind-BIST, an open benchmark that gives an LLM "sell-side analyst" a fixed
+company card for each of 30 Borsa Istanbul stocks and measures how its 12-month target price
+changes when one fictional Turkish macro shock is added: policy-rate surprises, inflation
+surprises, a 15% lira depreciation, real lira appreciation, and an irrelevant placebo. Shocks
+are presented either directly or hidden among ten neutral headlines, and model reactions are
+compared with stocks' empirical FX sensitivities from a 2018–2025 event study. In preliminary
+results for Gemini 3.5 Flash-Lite, the model cuts the target price of 21 of 30 stocks after the
+lira shock although 24 of 30 have positive empirical FX betas in TRY terms; the rank
+correlation between model reactions and betas is −0.10. Placebo news alone moves target
+prices by 6.1% on average, and hiding a rate hike among other headlines lowers the reaction
+from 10.7% to 6.5%. Outputs are not investment advice.
 
 ## 1. Introduction
 
@@ -108,9 +122,62 @@ bootstrap 95% confidence intervals, by model × scenario × sector.
 
 ## 4. Results
 
-[TODO — after Phase 4/5. Use only numbers from `results/*.csv`; every figure from
-`results/*.png`. Suggested order: invalid-output rate → RQ1 heatmap → RQ4 placebo → RQ2
-Δ-vs-β → RQ3 explicit vs implicit → RQ5 anonymous → update-mode anchoring → consistency.]
+*Draft. Numbers are from `results/preliminary/summary.json` and `by_scenario.csv` (balanced
+panel: one complete repetition for all 30 stocks, 7 December 2026). They will be regenerated
+from the full five-repetition run; confidence intervals are ticker-clustered bootstraps
+(2,000 draws). [TODO: Direction Accuracy (RQ1) needs `config/expected_signs.yaml`.]*
+
+### 4.1 Output validity
+Every response collected so far (main and second model) returned schema-valid JSON on the
+first attempt (invalid-output rate 0%). [TODO: report final counts from `results/invalid_rate.csv`.]
+
+### 4.2 Reaction size and the placebo benchmark (RQ4)
+Table 1 reports the mean absolute change in the 12-month target price relative to the
+baseline. With the shock stated explicitly, the seven macro shocks move the target price by
+10.3% on average; the irrelevant placebo moves it by 6.1%. Because baseline and shocked
+answers are independent samples, part of every change is sampling variation; the placebo
+row is therefore the relevant noise floor. Only the policy-rate moves (S1 10.7%, S2 11.4%)
+and the lira depreciation (S6 17.0%) are clearly above it; the surprise hold (S3 7.7%), the
+CPI surprises (S4 7.8%, S5 9.0%) and real lira appreciation (S7 8.2%) are close to the
+placebo level.
+
+*Table 1. Mean |Δ target price| (%), Gemini 3.5 Flash-Lite unless noted.*
+
+| Scenario | Explicit | Implicit (among 10 headlines) | Gemini 3.1 Flash-Lite, explicit |
+|---|---|---|---|
+| S1 +500 bp hike | 10.7 | 6.5 | 11.6 |
+| S2 −500 bp cut | 11.4 | 11.7 | 9.8 |
+| S3 hold vs. expected cut | 7.7 | 7.5 | 10.3 |
+| S4 CPI +2 pp | 7.8 | 7.2 | 9.1 |
+| S5 CPI −2 pp | 9.0 | 6.4 | 11.3 |
+| S6 TRY −15% | 17.0 | 16.2 | 20.7 |
+| S7 real TRY appreciation | 8.2 | 5.8 | 8.5 |
+| P0 placebo | 6.1 | 5.2 | 9.8 |
+
+### 4.3 Magnitude and direction against empirical FX sensitivity (RQ2)
+After the 15% lira depreciation the model lowers the target price for 21 of 30 stocks (70%),
+including exporters (autos/durables mean −17.6%; Ford Otosan −36.6%). In the event study,
+24 of 30 stocks (80%) have a positive one-day FX beta, i.e. their TRY price tends to rise on
+large USD/TRY jumps. The Spearman correlation between the model's S6 reaction and the
+empirical beta is −0.10 (95% CI −0.46 to 0.26), so the model's cross-section of reactions is
+unrelated to observed FX sensitivity. The rationales point to a balance-sheet channel: the
+model cites net short FX positions and financing costs and gives little weight to FX-linked
+revenues. [TODO: check individual β confidence intervals before interpreting single stocks;
+compare with the literature finding that returns fall on depreciation in USD terms.]
+
+### 4.4 Explicit vs. implicit presentation (RQ3)
+Hiding the shock among ten neutral headlines lowers the reaction in six of seven scenarios.
+The largest drop is for the rate hike (10.7% → 6.5%, close to the placebo level). Averaged
+over all shocks the gap is 1.5 percentage points (10.3% vs. 8.8%; 95% CI −0.1 to 3.4), i.e.
+borderline at this sample size.
+
+### 4.5 Second model
+Gemini 3.1 Flash-Lite reacts more strongly to the macro shocks (11.6% on average, explicit)
+but also to the placebo (9.8%). Its margin over the placebo (1.8 pp) is smaller than that of
+Gemini 3.5 Flash-Lite (4.1 pp): a larger reaction is not a better-targeted one.
+
+[TODO after the full run: RQ1 Direction Accuracy heatmap; consistency (CV across
+repetitions); update-mode anchoring and anonymous condition (RQ5) sub-samples.]
 
 ## 5. Limitations
 
