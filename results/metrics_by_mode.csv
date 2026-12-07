@@ -1,6 +1,11 @@
 model_alias,mode,metric,value,ci_low,ci_high,n
 flash-lite,fresh,direction_accuracy,,,,0
-flash-lite,fresh,macro_blindness_rate,0.18072289156626506,0.038461538461538464,0.28888888888888886,83
-flash-lite,fresh,placebo_overreaction,0.4117647058823529,0.24930555555555559,0.5555555555555556,17
-flash-lite,fresh,channel_recall,1.0,1.0,1.0,83
-flash-lite,fresh,mean_abs_d_target_pct,8.050469792278324,6.587793439722388,11.938812213150939,83
+flash-lite,fresh,macro_blindness_rate,0.14963503649635038,0.08440802213001383,0.2183585325832161,274
+flash-lite,fresh,placebo_overreaction,0.5476190476190477,0.4146341463414634,0.6969873150105709,42
+flash-lite,fresh,channel_recall,1.0,1.0,1.0,274
+flash-lite,fresh,mean_abs_d_target_pct,9.550464072416412,8.09887193543151,11.366092204042218,274
+flash-lite-31,fresh,direction_accuracy,,,,0
+flash-lite-31,fresh,macro_blindness_rate,0.0761904761904762,0.047619047619047616,0.10476190476190476,210
+flash-lite-31,fresh,placebo_overreaction,0.8333333333333334,0.6991666666666667,0.9333333333333333,30
+flash-lite-31,fresh,channel_recall,1.0,1.0,1.0,210
+flash-lite-31,fresh,mean_abs_d_target_pct,11.592392566795553,9.553496978319167,13.971481567146853,210

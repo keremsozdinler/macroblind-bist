@@ -3,7 +3,7 @@
 > **Working draft skeleton.** Sections marked `[TODO]` need results (Phase 4–5) or Kerem's
 > own writing. No result, number or citation in this file may be invented: every figure must
 > come from `results/`, every reference from Kerem's literature review
-> (`paper/related_work_todo.md`). Kerem rewrites every section in his own words.
+> (`paper/related_work_todo.md`). Kerem rewrites every section in their own words.
 >
 > **Not investment advice.** All ratings and target prices are outputs of an academic
 > benchmark.
@@ -70,12 +70,19 @@ quota). Texts are written as news items in English (Turkish versions available).
 
 ### 3.4 Models and output
 Models are Google Gemini models accessed through the free tier of the Gemini API
-(`config/models.yaml`): `gemini-3.5-flash-lite` for the pilot and `gemini-3.8-flash` for the
-main results, optionally `gemini-4-carbon` on a sub-sample. [TODO — confirm the exact model
-IDs with `macroblind list-models` and fill in the model versions returned by the API and the
-run dates from `data/runs/*.json`.] Using the free tier keeps the benchmark reproducible at
-zero cost; the trade-off is that rate limits are set by the provider, not guaranteed, and
-can change, so runs are paced client-side and resume from a response cache.
+(`config/models.yaml`). The main model is `gemini-3.5-flash-lite` (pilot from 6 December
+2026, main run from 6 December 2026 onward); `gemini-3.1-flash-lite` is a second model run on
+the explicit condition with one repetition (7 December 2026). Both IDs were confirmed with the
+API's model list. The originally planned main model, `gemini-3.8-flash`, and the other flash
+variants (3.5–3.7) returned HTTP 503 "high demand" on every request on 6 December 2026, and
+`gemini-4-carbon` had no free-tier quota for the project, so they were not used. [TODO —
+report the model versions returned by the API and the run dates from `results/runs/*.json`.]
+Using the free tier keeps the benchmark reproducible at zero cost; the trade-off is that
+limits are set by the provider and can change. During our runs the free-tier limit was 500
+requests per day per model, so the 2,700-call main run spans several days. Jobs are ordered
+repetition-first (all 30 stocks for repetition 1, then repetition 2, ...), so that each
+day's partial results stay balanced across stocks; requests are paced client-side and every
+response is cached, so interrupted runs resume without repeating calls.
 Web search and tools are disabled. Sampling parameters are left at provider defaults;
 reasoning effort is fixed to the same level for all models. The model must return a JSON
 object (rating, 12-month target price, expected return, next-FY EPS, key drivers, macro
