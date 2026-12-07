@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "macroblind-bist"
+version = "0.0.1"
+description = "MacroBlind-BIST: do LLM equity-analyst agents correctly incorporate macroeconomic shocks? A benchmark on Borsa Istanbul."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "pydantic>=2.6",
+    "pyyaml>=6.0",
+    "jinja2>=3.1",
+    "python-dotenv>=1.0",
+    "google-genai>=1.0",   # main provider: Gemini API free tier
+    "anthropic>=0.70",     # optional paid alternative
+]
+
+[project.optional-dependencies]
+# Upper bounds on pandas/scipy/statsmodels: on the dev machine, Windows Application Control
+# blocks the native DLLs of the newest wheels (pandas 3.x, scipy 1.18, statsmodels 0.15).
+# Phase 1: data collection
+data = [
+    "yfinance>=0.2.40",
+    "isyatirimhisse>=1.0",
+    "evds>=0.3",
+    "pandas>=2.2,<3",
+    "truststore>=0.9",   # OS certificate store, so isyatirimhisse keeps TLS verification on
+]
+# Phase 3/5: ground truth, metrics, report
+analysis = [
+    "pandas>=2.2,<3",
+    "numpy>=1.26",
+    "scipy>=1.14,<1.16",
+    "statsmodels>=0.14.4,<0.15",
+    "matplotlib>=3.8",
+]
+# Optional comparison providers
+openai = ["openai>=1.40"]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[project.scripts]
+macroblind = "macroblind.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+macroblind = ["prompts/*.j2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

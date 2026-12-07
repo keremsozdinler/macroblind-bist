@@ -1,0 +1,37 @@
+{
+  "run_id": "20261206T185947Z_flash-lite",
+  "model_alias": "flash-lite",
+  "model_id": "gemini-3.5-flash-lite",
+  "jobs": 80,
+  "records": 80,
+  "valid": 80,
+  "invalid_rate": 0.0,
+  "api_calls_made": 78,
+  "spend_this_run_usd": 0.0,
+  "total_spend_usd": 0.0,
+  "seconds": 917.5,
+  "stopped": null,
+  "estimate_usd": 0.0,
+  "estimate_vs_actual_pct": null,
+  "args": {
+    "tickers": [
+      "AKBNK",
+      "FROTO",
+      "BIMAS",
+      "THYAO",
+      "EREGL"
+    ],
+    "scenarios": [
+      "S1",
+      "S6",
+      "P0"
+    ],
+    "conditions": [
+      "explicit",
+      "implicit"
+    ],
+    "mode": "fresh",
+    "reps": 2,
+    "batch": false
+  }
+}

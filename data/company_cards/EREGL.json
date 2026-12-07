@@ -1,0 +1,202 @@
+{
+  "ticker": "EREGL",
+  "name": "Eregli Demir ve Çelik Fabrikalari T.A.S.",
+  "sector": "iron_steel",
+  "sector_label": "Iron & steel",
+  "statement_layout": "industrial",
+  "snapshot_date": "2026-12-04",
+  "currency": "TRY",
+  "units": "TRY millions unless stated otherwise",
+  "description": "Eregli Demir ve Çelik Fabrikalari T.A.S., together with its subsidiaries, produces and sells iron and steel rolled products, alloyed and non-alloyed iron, cast and pressed steel, coke, and by-products in Turkey and internationally. The company offers flat steel products, including hot and cold rolled flat steel, plate, tin, chrome, and galvanized coated sheets. It also engages in the production of integrated and electrical steel; renewable energy generation; industrial gas production and sale; pellets; iron and magnesite ores; refractory; trading; recycling; and special purpose business.",
+  "price": {
+    "date": "2026-12-04",
+    "close_try": 30.24
+  },
+  "shares_outstanding_mn": 7000.0,
+  "market_cap_mn": 211680.0,
+  "financials": [
+    {
+      "period": "FY2022",
+      "values": {
+        "cash": 15186.5,
+        "st_financial_investments": 700.2,
+        "total_assets": 174893.6,
+        "st_financial_debt": 21172.3,
+        "lt_financial_debt": 8408.4,
+        "equity_total": 118662.2,
+        "equity_parent": 115645.2,
+        "minority_interests": 3017.0,
+        "share_capital": 3500.0,
+        "revenue": 127782.9,
+        "gross_profit": 25538.8,
+        "operating_profit": 23570.0,
+        "pretax_profit": 22112.5,
+        "net_income": 18653.1,
+        "net_income_parent": 18005.0,
+        "d_and_a": 3493.8,
+        "domestic_sales": 102953.8,
+        "export_sales": 18515.7,
+        "net_fx_position": -4740.1,
+        "capex": -11345.1,
+        "free_cash_flow": -3472.2
+      }
+    },
+    {
+      "period": "FY2023",
+      "values": {
+        "cash": 24073.0,
+        "st_financial_investments": 1737.8,
+        "total_assets": 310033.2,
+        "st_financial_debt": 56761.1,
+        "lt_financial_debt": 10979.6,
+        "equity_total": 191528.9,
+        "equity_parent": 186191.5,
+        "minority_interests": 5337.4,
+        "share_capital": 3500.0,
+        "revenue": 147899.8,
+        "gross_profit": 15656.9,
+        "operating_profit": 14749.6,
+        "pretax_profit": 8837.1,
+        "net_income": 4329.1,
+        "net_income_parent": 4033.1,
+        "d_and_a": 5372.7,
+        "domestic_sales": 124640.9,
+        "export_sales": 15902.8,
+        "net_fx_position": 609.3,
+        "capex": -22765.1,
+        "free_cash_flow": -14262.0
+      }
+    },
+    {
+      "period": "FY2024",
+      "values": {
+        "cash": 72331.1,
+        "st_financial_investments": 2076.2,
+        "total_assets": 556500.5,
+        "st_financial_debt": 48052.0,
+        "lt_financial_debt": 110705.0,
+        "equity_total": 319932.8,
+        "equity_parent": 310146.0,
+        "minority_interests": 9786.8,
+        "share_capital": 7000.0,
+        "revenue": 267098.8,
+        "gross_profit": 26184.5,
+        "operating_profit": 27561.0,
+        "pretax_profit": 17699.7,
+        "net_income": 18577.6,
+        "net_income_parent": 17646.1,
+        "d_and_a": 11567.3,
+        "domestic_sales": 205133.1,
+        "export_sales": 53033.9,
+        "net_fx_position": 6612.8,
+        "capex": -45959.6,
+        "free_cash_flow": -4908.6
+      }
+    },
+    {
+      "period": "FY2025",
+      "values": {
+        "cash": 143557.4,
+        "st_financial_investments": 0.0,
+        "total_assets": 694350.4,
+        "st_financial_debt": 49748.1,
+        "lt_financial_debt": 147096.9,
+        "equity_total": 369570.0,
+        "equity_parent": 357750.0,
+        "minority_interests": 11819.9,
+        "share_capital": 7000.0,
+        "revenue": 259711.0,
+        "gross_profit": 23079.1,
+        "operating_profit": 12371.9,
+        "pretax_profit": 4575.4,
+        "net_income": 863.2,
+        "net_income_parent": 636.3,
+        "d_and_a": 14042.4,
+        "domestic_sales": 182408.6,
+        "export_sales": 55375.5,
+        "net_fx_position": -549.5,
+        "capex": -19078.5,
+        "free_cash_flow": 59384.6
+      }
+    },
+    {
+      "period": "9M2026",
+      "values": {
+        "cash": 112158.1,
+        "st_financial_investments": 249.6,
+        "total_assets": 625035.1,
+        "st_financial_debt": 72352.3,
+        "lt_financial_debt": 90592.5,
+        "equity_total": 347729.6,
+        "equity_parent": 336972.7,
+        "minority_interests": 10756.9,
+        "share_capital": 7000.0,
+        "revenue": 195858.8,
+        "gross_profit": 17721.4,
+        "operating_profit": 9501.9,
+        "pretax_profit": 2551.8,
+        "net_income": 11510.8,
+        "net_income_parent": 11143.4,
+        "d_and_a": 11641.0,
+        "domestic_sales": 164526.7,
+        "export_sales": 31332.1,
+        "net_fx_position": -3664.7,
+        "capex": -9952.7,
+        "free_cash_flow": 9942.5
+      }
+    },
+    {
+      "period": "TTM",
+      "values": {
+        "revenue": 307654.6,
+        "gross_profit": 28962.2,
+        "operating_profit": 15949.2,
+        "pretax_profit": 6665.7,
+        "net_income": 9857.7,
+        "net_income_parent": 9395.6,
+        "d_and_a": 17732.2,
+        "domestic_sales": 234463.5,
+        "export_sales": 51264.2,
+        "capex": -18058.7,
+        "free_cash_flow": 33146.5
+      }
+    },
+    {
+      "period": "LATEST (9M2026)",
+      "values": {
+        "cash": 112158.1,
+        "st_financial_investments": 249.6,
+        "total_assets": 625035.1,
+        "st_financial_debt": 72352.3,
+        "lt_financial_debt": 90592.5,
+        "equity_total": 347729.6,
+        "equity_parent": 336972.7,
+        "minority_interests": 10756.9,
+        "share_capital": 7000.0,
+        "net_fx_position": -3664.7
+      }
+    }
+  ],
+  "ratios": {
+    "pe_ttm": 22.5,
+    "pb": 0.63,
+    "eps_ttm_try": 1.34,
+    "roe_ttm_pct": 2.8,
+    "ebitda_ttm_mn": 33681.4,
+    "net_debt_mn": 50537.1,
+    "net_debt_to_ebitda_ttm": 1.5
+  },
+  "fx_position_note": "Net FX position (incl. hedges) -3,665 mn TRY (-1% of parent equity): roughly balanced FX position.",
+  "export_share_pct": 17.9,
+  "notes": [
+    "EBITDA = operating profit (incl. other operating income/expense) + D&A, TTM.",
+    "Turkish non-financial companies report under IAS 29 (hyperinflation accounting) from FY2023; periods may be in different measuring units, so year-on-year comparisons and TTM sums are approximate."
+  ],
+  "missing_fields": [],
+  "not_meaningful": [],
+  "sources": {
+    "financials": "İş Yatırım MaliTablo (financialGroup=1) via isyatirimhisse",
+    "price": "Yahoo Finance via yfinance (unadjusted close)",
+    "description_name": "Yahoo Finance company profile via yfinance"
+  }
+}

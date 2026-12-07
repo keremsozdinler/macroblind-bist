@@ -1,0 +1,205 @@
+{
+  "ticker": "EKGYO",
+  "name": "Emlak Konut Gayrimenkul Yatirim Ortakligi A.S.",
+  "sector": "reit",
+  "sector_label": "Real estate investment trust",
+  "statement_layout": "industrial",
+  "snapshot_date": "2026-12-04",
+  "currency": "TRY",
+  "units": "TRY millions unless stated otherwise",
+  "description": "Emlak Konut Gayrimenkul Yatirim Ortakligi A.S., a long-established brand in the construction sector, began. Establishing environmentally friendly, modern cities that would add comfort to human life was determined as a corporate vision. With this basic purpose, Emlak Konut became the architect of many innovative applications in its sector.",
+  "price": {
+    "date": "2026-12-04",
+    "close_try": 15.35
+  },
+  "shares_outstanding_mn": 3800.0,
+  "market_cap_mn": 58330.0,
+  "financials": [
+    {
+      "period": "FY2022",
+      "values": {
+        "cash": 9897.4,
+        "st_financial_investments": 0.0,
+        "total_assets": 121282.4,
+        "st_financial_debt": 4819.5,
+        "lt_financial_debt": 5068.4,
+        "equity_total": 62602.5,
+        "equity_parent": 62602.5,
+        "minority_interests": 0.0,
+        "share_capital": 3800.0,
+        "revenue": 20517.9,
+        "gross_profit": 5126.5,
+        "operating_profit": 5494.3,
+        "pretax_profit": 1317.4,
+        "net_income": 1317.4,
+        "net_income_parent": 1317.4,
+        "d_and_a": 59.4,
+        "domestic_sales": 0.0,
+        "export_sales": 0.0,
+        "net_fx_position": 5.1,
+        "capex": 53.7,
+        "free_cash_flow": -3334.5
+      }
+    },
+    {
+      "period": "FY2023",
+      "values": {
+        "cash": 22030.6,
+        "st_financial_investments": 0.0,
+        "total_assets": 174455.7,
+        "st_financial_debt": 4529.8,
+        "lt_financial_debt": 1824.0,
+        "equity_total": 84533.2,
+        "equity_parent": 84533.2,
+        "minority_interests": 0.0,
+        "share_capital": 3800.0,
+        "revenue": 40283.0,
+        "gross_profit": 12045.5,
+        "operating_profit": 5494.0,
+        "pretax_profit": -5505.9,
+        "net_income": -5505.9,
+        "net_income_parent": -5505.9,
+        "d_and_a": 112.1,
+        "domestic_sales": 0.0,
+        "export_sales": 0.0,
+        "net_fx_position": 12.7,
+        "capex": -53.9,
+        "free_cash_flow": 13563.3
+      }
+    },
+    {
+      "period": "FY2024",
+      "values": {
+        "cash": 10349.5,
+        "st_financial_investments": 0.0,
+        "total_assets": 263890.0,
+        "st_financial_debt": 16887.9,
+        "lt_financial_debt": 0.0,
+        "equity_total": 127380.6,
+        "equity_parent": 127380.6,
+        "minority_interests": 0.0,
+        "share_capital": 3800.0,
+        "revenue": 41261.0,
+        "gross_profit": 8592.0,
+        "operating_profit": 10571.6,
+        "pretax_profit": 7637.4,
+        "net_income": 16737.8,
+        "net_income_parent": 16737.8,
+        "d_and_a": 165.5,
+        "domestic_sales": 41261.0,
+        "export_sales": 0.0,
+        "net_fx_position": 13.4,
+        "capex": -432.0,
+        "free_cash_flow": -29603.9
+      }
+    },
+    {
+      "period": "FY2025",
+      "values": {
+        "cash": 16251.9,
+        "st_financial_investments": 1980.0,
+        "total_assets": 400949.7,
+        "st_financial_debt": 34906.7,
+        "lt_financial_debt": 32322.5,
+        "equity_total": 162193.8,
+        "equity_parent": 162193.8,
+        "minority_interests": 0.0,
+        "share_capital": 3800.0,
+        "revenue": 101829.2,
+        "gross_profit": 30257.6,
+        "operating_profit": 28249.6,
+        "pretax_profit": 20732.7,
+        "net_income": 5948.5,
+        "net_income_parent": 5948.5,
+        "d_and_a": 216.5,
+        "domestic_sales": 101829.2,
+        "export_sales": 0.0,
+        "net_fx_position": 135.3,
+        "capex": -826.2,
+        "free_cash_flow": -49490.2
+      }
+    },
+    {
+      "period": "9M2026",
+      "values": {
+        "cash": 48687.1,
+        "st_financial_investments": 2017.5,
+        "total_assets": 458792.4,
+        "st_financial_debt": 39043.3,
+        "lt_financial_debt": 32447.7,
+        "equity_total": 164007.1,
+        "equity_parent": 164007.1,
+        "minority_interests": 0.0,
+        "share_capital": 3800.0,
+        "revenue": 70243.0,
+        "gross_profit": 24581.0,
+        "operating_profit": 22122.7,
+        "pretax_profit": 15359.4,
+        "net_income": 4285.3,
+        "net_income_parent": 4285.3,
+        "d_and_a": 163.3,
+        "domestic_sales": 0.0,
+        "export_sales": 0.0,
+        "net_fx_position": 0.0,
+        "capex": -2243.4,
+        "free_cash_flow": -10328.1
+      }
+    },
+    {
+      "period": "TTM",
+      "values": {
+        "revenue": 94064.5,
+        "gross_profit": 31676.1,
+        "operating_profit": 26479.4,
+        "pretax_profit": 18859.9,
+        "net_income": -1546.3,
+        "net_income_parent": -1546.3,
+        "d_and_a": 212.4,
+        "domestic_sales": 41699.2,
+        "export_sales": 0.0,
+        "capex": -2307.1,
+        "free_cash_flow": 3014.6
+      }
+    },
+    {
+      "period": "LATEST (9M2026)",
+      "values": {
+        "cash": 48687.1,
+        "st_financial_investments": 2017.5,
+        "total_assets": 458792.4,
+        "st_financial_debt": 39043.3,
+        "lt_financial_debt": 32447.7,
+        "equity_total": 164007.1,
+        "equity_parent": 164007.1,
+        "minority_interests": 0.0,
+        "share_capital": 3800.0,
+        "net_fx_position": 0.0
+      }
+    }
+  ],
+  "ratios": {
+    "pe_ttm": null,
+    "pb": 0.36,
+    "eps_ttm_try": -0.41,
+    "roe_ttm_pct": -0.9,
+    "ebitda_ttm_mn": 26691.8,
+    "net_debt_mn": 20786.3,
+    "net_debt_to_ebitda_ttm": 0.78
+  },
+  "fx_position_note": "Net FX position (incl. hedges) 0 mn TRY (+0% of parent equity): roughly balanced FX position.",
+  "export_share_pct": 0.0,
+  "notes": [
+    "TTM net income attributable to parent is negative: P/E not meaningful.",
+    "EBITDA = operating profit (incl. other operating income/expense) + D&A, TTM.",
+    "Turkish non-financial companies report under IAS 29 (hyperinflation accounting) from FY2023; periods may be in different measuring units, so year-on-year comparisons and TTM sums are approximate."
+  ],
+  "missing_fields": [],
+  "not_meaningful": [
+    "ratios.pe_ttm"
+  ],
+  "sources": {
+    "financials": "İş Yatırım MaliTablo (financialGroup=1) via isyatirimhisse",
+    "price": "Yahoo Finance via yfinance (unadjusted close)",
+    "description_name": "Yahoo Finance company profile via yfinance"
+  }
+}

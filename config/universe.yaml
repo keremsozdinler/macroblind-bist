@@ -1,0 +1,24 @@
+# 30-company universe (SPEC §4). Tickers to be validated in Phase 1
+# (still listed + data retrievable via yfinance "<TICKER>.IS" and isyatirimhisse).
+# Problematic tickers will be reported with same-sector alternatives.
+# All company cards are pinned to this date: last close on/before it, latest financials
+# published by then (2026/9, i.e. 9M2026). Chosen in Phase 1 as the last trading day before
+# the data pull (2026-12-06).
+snapshot_date: 2026-12-04
+
+sectors:
+  banks: [AKBNK, GARAN, YKBNK, ISCTR]
+  holdings: [KCHOL, SAHOL]
+  auto_durables_exporters: [FROTO, TOASO, ARCLK, VESTL]
+  airlines: [THYAO, PGSUS]
+  iron_steel: [EREGL, KRDMD]
+  food_retail: [BIMAS, MGROS, SOKM]
+  energy_refining: [TUPRS, AKSEN, ENJSA]
+  telecom: [TCELL, TTKOM]
+  defense: [ASELS]
+  glass_chemicals: [SISE, PETKM]
+  food_beverage: [ULKER, CCOLA, AEFES]
+  cement: [CIMSA]
+  reit: [EKGYO]
+
+pilot_tickers: [AKBNK, FROTO, BIMAS, THYAO, EREGL]

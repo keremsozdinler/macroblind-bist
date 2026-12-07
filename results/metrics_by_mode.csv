@@ -1,0 +1,6 @@
+model_alias,mode,metric,value,ci_low,ci_high,n
+flash-lite,fresh,direction_accuracy,,,,0
+flash-lite,fresh,macro_blindness_rate,0.18072289156626506,0.038461538461538464,0.28888888888888886,83
+flash-lite,fresh,placebo_overreaction,0.4117647058823529,0.24930555555555559,0.5555555555555556,17
+flash-lite,fresh,channel_recall,1.0,1.0,1.0,83
+flash-lite,fresh,mean_abs_d_target_pct,8.050469792278324,6.587793439722388,11.938812213150939,83

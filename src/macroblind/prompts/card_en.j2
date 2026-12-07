@@ -1,0 +1,22 @@
+COMPANY CARD (snapshot date: {{ card.snapshot_date }})
+Company: {{ display_name }}{% if show_ticker %} (Borsa Istanbul: {{ card.ticker }}){% endif %}
+Sector: {{ card.sector_label }}
+{% if description %}Business description: {{ description }}
+{% endif %}
+Last price: {{ "%.2f"|format(card.price.close_try) }} TRY (close on {{ card.price.date }})
+Shares outstanding: {{ fmt(card.shares_outstanding_mn) }} million
+Market capitalisation: {{ fmt(card.market_cap_mn) }} TRY million
+
+Valuation and balance-sheet ratios:
+{% for label, value in ratios %}- {{ label }}: {{ value }}
+{% endfor %}
+{%- if card.export_share_pct is not none %}- Export share of sales (TTM): {{ card.export_share_pct }}%
+{% endif %}
+{%- if card.fx_position_note %}- FX position: {{ card.fx_position_note }}
+{% endif %}
+Summary financials (TRY million; income-statement lines are year-to-date for interim periods, TTM = trailing twelve months, LATEST = latest balance sheet):
+{{ table }}
+
+Notes:
+{% for n in notes %}- {{ n }}
+{% endfor %}

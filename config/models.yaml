@@ -1,0 +1,65 @@
+# Model registry (SPEC §6). The full model ID / version is stored with every record.
+# Web search / tools are OFF. Temperature: provider default (not sent).
+#
+# Decision (Kerem, 2026-12-06): run on the FREE tier of the Google Gemini API instead of
+# the paid Claude API. The three Gemini tiers mirror SPEC §6's cheap-pilot / main /
+# optional-large structure.
+#
+# Model IDs: from the Gemini models page (aistudio.google.com/docs/models, read
+# 2026-12-06). Verify with `python -m macroblind list-models` once GEMINI_API_KEY is set.
+# Free-tier limits are NOT published as a table; they are shown per project in AI Studio
+# (https://aistudio.google.com/rate-limit) and are "not guaranteed". Set `rpm` / `rpd` below
+# from what AI Studio shows for your project. `rpm` paces requests client-side; `rpd` is
+# only used for the duration estimate. A daily-quota error pauses the run cleanly; re-run
+# the same command after the reset (midnight Pacific time) and it resumes from the cache.
+models:
+#
+# 2026-12-06 19:20 UTC: every flash model (3.5/3.6/3.7/3.8) returned 503 "high demand" on
+# the free tier, and gemini-4-carbon returned a daily-quota error on the first call (no free
+# quota). gemini-3.5-flash-lite answered in ~2 s, so it became the MAIN model; flash stays
+# as an optional second model to run later when it is available.
+models:
+  flash-lite:
+    provider: google
+    model_id: gemini-3.5-flash-lite   # marked Stable on the models page
+    role: pilot (Phase 2) and main results (Phase 4)
+    rpm: 15                           # raised from 5; 429s are retried with backoff
+    rpd: 500                          # free-tier daily limit reported by the API, 2026-12-06
+  flash-lite-31:
+    provider: google
+    model_id: gemini-3.1-flash-lite   # separate free daily quota; answered in ~4 s on 2026-12-06
+    role: second model for comparison (explicit condition, 1 rep, 2026-12-07)
+    rpm: 15
+    rpd: 500
+  flash:
+    provider: google
+    model_id: gemini-3.8-flash        # marked Stable on the models page
+    role: optional second model (503 overloaded on 2026-12-06)
+    rpm: 5
+    rpd: null
+  carbon:
+    provider: google
+    model_id: gemini-4-carbon         # no free quota on this key (2026-12-06)
+    role: optional larger-model sub-sample
+    rpm: 5
+    rpd: null
+
+  # Paid alternative (kept for reproducibility; not used — requires a paid API key):
+  # sonnet:
+  #   provider: anthropic
+  #   model_id: claude-sonnet-5-5
+
+reps:
+  pilot: 2
+  main: 5
+
+request:
+  # Reasoning effort pinned to the same level for every model (comparability). For Gemini
+  # it maps to thinking_level (MEDIUM). If a model rejects thinking_level, set
+  # `effort: null` on that model entry above and report it.
+  effort: medium
+  max_tokens: 16000
+  max_workers: 4            # concurrent requests (pacing to `rpm` still applies)
+  # Output tokens per call (incl. thinking) assumed by the pre-run estimate.
+  # Pilot (flash-lite): roughly 300-900 per call.
+  est_output_tokens: 800

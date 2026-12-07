@@ -1,0 +1,160 @@
+{
+  "ticker": "ISCTR",
+  "name": "Türkiye Is Bankasi A.S.",
+  "sector": "banks",
+  "sector_label": "Banking",
+  "statement_layout": "bank",
+  "snapshot_date": "2026-12-04",
+  "currency": "TRY",
+  "units": "TRY millions unless stated otherwise",
+  "description": "Türkiye Is Bankasi A.S., together with its subsidiaries, provides various banking products and services to individuals and businesses in Turkey. It operates through Corporate/Commercial Banking; Retail/Private Banking; Treasury Operations and Investment Activities; Insurance and Reinsurance Activities; and Other segments. The company offers personal loans comprising land, education, overdraft, and yacht loans; car and home loans; credit and debit cards; deposit and investment products, such as term deposits, term TL, term FX, term gold, non-term deposits, gold, equities, futures and options markets, mutual funds, Eurobonds, and debt instruments; digital banking; compulsory earthquake, motor vehicle compulsory third party liability, comprehensive motor, health, personal accident, workplace, life, critical illness, credit card payment protecting, and loan payment protection insurance products; pension funds; and expat, private, and startup banking services.",
+  "price": {
+    "date": "2026-12-04",
+    "close_try": 11.63
+  },
+  "shares_outstanding_mn": 25000.0,
+  "market_cap_mn": 290749.7,
+  "financials": [
+    {
+      "period": "FY2022",
+      "values": {
+        "total_assets": 1715429.5,
+        "loans": 878092.4,
+        "deposits": 952634.8,
+        "equity_total": 210052.4,
+        "minority_interests": 18801.7,
+        "share_capital": 10000.0,
+        "net_interest_income": 86431.3,
+        "net_fees_commissions": 14671.4,
+        "total_operating_income": 153417.8,
+        "loan_loss_provisions": 19231.1,
+        "operating_expenses": 42171.5,
+        "pretax_profit": 84510.6,
+        "net_income": 69057.6,
+        "net_income_parent": 61598.6
+      }
+    },
+    {
+      "period": "FY2023",
+      "values": {
+        "total_assets": 2954739.0,
+        "loans": 1334291.9,
+        "deposits": 1710049.8,
+        "equity_total": 303356.5,
+        "minority_interests": 35159.6,
+        "share_capital": 10000.0,
+        "net_interest_income": 89023.5,
+        "net_fees_commissions": 40133.0,
+        "total_operating_income": 234459.3,
+        "loan_loss_provisions": 24389.5,
+        "operating_expenses": 93011.5,
+        "pretax_profit": 99848.4,
+        "net_income": 86369.9,
+        "net_income_parent": 72253.7
+      }
+    },
+    {
+      "period": "FY2024",
+      "values": {
+        "total_assets": 3860693.7,
+        "loans": 1887288.6,
+        "deposits": 2179414.9,
+        "equity_total": 372711.7,
+        "minority_interests": 54543.2,
+        "share_capital": 25000.0,
+        "net_interest_income": 79465.8,
+        "net_fees_commissions": 85361.9,
+        "total_operating_income": 280825.3,
+        "loan_loss_provisions": 25700.8,
+        "operating_expenses": 135153.9,
+        "pretax_profit": 72096.8,
+        "net_income": 63767.2,
+        "net_income_parent": 45536.8
+      }
+    },
+    {
+      "period": "FY2025",
+      "values": {
+        "total_assets": 5389331.7,
+        "loans": 2716988.0,
+        "deposits": 3172834.7,
+        "equity_total": 504818.2,
+        "minority_interests": 76757.7,
+        "share_capital": 25000.0,
+        "net_interest_income": 155473.4,
+        "net_fees_commissions": 123147.6,
+        "total_operating_income": 424518.4,
+        "loan_loss_provisions": 64731.3,
+        "operating_expenses": 186090.3,
+        "pretax_profit": 113422.3,
+        "net_income": 90064.4,
+        "net_income_parent": 67873.3
+      }
+    },
+    {
+      "period": "9M2026",
+      "values": {
+        "total_assets": 6285415.5,
+        "loans": 3234015.1,
+        "deposits": 3632683.6,
+        "equity_total": 551629.3,
+        "minority_interests": 93414.9,
+        "share_capital": 25000.0,
+        "net_interest_income": 163630.8,
+        "net_fees_commissions": 118617.9,
+        "total_operating_income": 397148.5,
+        "loan_loss_provisions": 63327.9,
+        "operating_expenses": 193590.8,
+        "pretax_profit": 70345.9,
+        "net_income": 59058.9,
+        "net_income_parent": 40437.0
+      }
+    },
+    {
+      "period": "TTM",
+      "values": {
+        "net_interest_income": 218694.3,
+        "net_fees_commissions": 153972.6,
+        "total_operating_income": 533198.3,
+        "loan_loss_provisions": 84942.3,
+        "operating_expenses": 248593.2,
+        "pretax_profit": 112752.3,
+        "net_income": 88832.4,
+        "net_income_parent": 64183.3
+      }
+    },
+    {
+      "period": "LATEST (9M2026)",
+      "values": {
+        "total_assets": 6285415.5,
+        "loans": 3234015.1,
+        "deposits": 3632683.6,
+        "equity_total": 551629.3,
+        "minority_interests": 93414.9,
+        "share_capital": 25000.0
+      }
+    }
+  ],
+  "ratios": {
+    "pe_ttm": 4.5,
+    "pb": 0.63,
+    "eps_ttm_try": 2.57,
+    "roe_ttm_pct": 14.0,
+    "loans_to_deposits": 0.89,
+    "net_debt_to_ebitda_ttm": null
+  },
+  "fx_position_note": null,
+  "export_share_pct": null,
+  "notes": [
+    "Bank: net debt/EBITDA and FX-position line not applicable / not reported."
+  ],
+  "missing_fields": [],
+  "not_meaningful": [
+    "ratios.net_debt_to_ebitda_ttm"
+  ],
+  "sources": {
+    "financials": "İş Yatırım MaliTablo (financialGroup=3) via isyatirimhisse",
+    "price": "Yahoo Finance via yfinance (unadjusted close)",
+    "description_name": "Yahoo Finance company profile via yfinance"
+  }
+}

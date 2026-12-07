@@ -1,0 +1,8 @@
+# Hard spending cap (SPEC §7). A run stops if the estimated or cumulative spend would
+# exceed the cap. Spend is tracked across runs in the SQLite cache.
+# Raised from the default 20 USD to 35 USD by Kerem on 2026-12-06 (for a paid Claude run).
+# The same day the project switched to the free Gemini tier (price 0 in pricing.yaml), so
+# this cap now only guards against accidental paid usage.
+total_usd_cap: 35.0
+per_run_usd_cap: null   # optional extra cap per single run
+require_confirmation: true   # overridden by --yes

@@ -1,0 +1,3 @@
+model_alias,condition,mode,cv_pct
+flash-lite,explicit,fresh,5.825376001183323
+flash-lite,implicit,fresh,5.061180879194828

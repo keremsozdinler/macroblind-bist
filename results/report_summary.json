@@ -1,0 +1,21 @@
+{
+  "records": 491,
+  "shock_pairs": 191,
+  "valid_pairs": 191,
+  "tables": [
+    "consistency.csv",
+    "implicit_gap.csv",
+    "invalid_rate.csv",
+    "metrics_by_condition.csv",
+    "metrics_by_mode.csv",
+    "metrics_by_model.csv",
+    "metrics_by_model_scenario.csv",
+    "metrics_by_model_sector.csv"
+  ],
+  "figures": [
+    "model_comparison.png",
+    "delta_vs_beta_S6.png",
+    "placebo_distribution.png",
+    "samples_for_review.md"
+  ]
+}

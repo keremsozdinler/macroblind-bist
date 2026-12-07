@@ -1,0 +1,26 @@
+# TCMB EVDS series used in Phase 1/3. Codes marked `verified: false` must be checked
+# against EVDS (use `python -m macroblind evds-search <keyword>` once EVDS_API_KEY is set)
+# before they are used for any result. Do not trust an unverified code.
+start_date: "2017-01-01"
+
+series:
+  usdtry:
+    code: TP.DK.USD.A.YTL
+    description: "USD/TRY indicative exchange rate (CBRT buying), daily"
+    verified: false
+  cpi_index:
+    code: TP.FG.J0
+    description: "CPI (2003=100), monthly index level"
+    verified: false
+  policy_rate:
+    code: null
+    description: "CBRT one-week repo (policy) rate"
+    verified: false
+  survey_policy_rate_expectation:
+    code: null
+    description: "Survey of Market Participants: expected policy rate after the next MPC meeting"
+    verified: false
+  survey_monthly_cpi_expectation:
+    code: null
+    description: "Survey of Market Participants: expected current-month CPI change (%)"
+    verified: false

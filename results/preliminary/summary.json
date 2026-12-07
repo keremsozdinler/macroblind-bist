@@ -1,0 +1,26 @@
+{
+  "model": "flash-lite",
+  "rep": 0,
+  "tickers": 7,
+  "pairs": 60,
+  "mean_abs_shock_explicit": 9.043201659386037,
+  "mean_abs_shock_implicit": 6.050564136238292,
+  "explicit_minus_implicit": 2.992637523147744,
+  "explicit_minus_implicit_ci95": [
+    -1.4837583678869448,
+    6.669243152110116
+  ],
+  "placebo_mean_abs": {
+    "explicit": 2.3147733882152925,
+    "implicit": 2.9894637198008005
+  },
+  "s6_spearman_model_vs_beta_fx": 0.08571428571428573,
+  "s6_spearman_p": 0.8717434402332361,
+  "s6_spearman_ci95": [
+    -0.92,
+    1.0
+  ],
+  "s6_exporters_mean_d_target_pct": -36.63594470046083,
+  "s6_share_negative_d_target": 0.6666666666666666,
+  "s6_share_positive_beta_fx": 0.5
+}

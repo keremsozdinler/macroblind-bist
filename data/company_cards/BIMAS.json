@@ -1,0 +1,204 @@
+{
+  "ticker": "BIMAS",
+  "name": "BIM Birlesik Magazalar A.S.",
+  "sector": "food_retail",
+  "sector_label": "Food retail",
+  "statement_layout": "industrial",
+  "snapshot_date": "2026-12-04",
+  "currency": "TRY",
+  "units": "TRY millions unless stated otherwise",
+  "description": "BIM Birlesik Magazalar A.S., together with its subsidiaries, operates retail stores in Turkey, Morocco, and Egypt. It sells meat, milk and milk products, beverages, legumes and bakery items, snacks and sweets, fruits and vegetables, frozen food, cleaning supplies, cosmetics and papers, and oils, as well as special buys and private label products. The company was incorporated in 1995 and is headquartered in Istanbul, Turkey.",
+  "price": {
+    "date": "2026-12-04",
+    "close_try": 373.0
+  },
+  "shares_outstanding_mn": 1200.0,
+  "market_cap_mn": 447600.0,
+  "financials": [
+    {
+      "period": "FY2022",
+      "values": {
+        "cash": 3594.9,
+        "st_financial_investments": 3315.8,
+        "total_assets": 126101.0,
+        "st_financial_debt": 4037.6,
+        "lt_financial_debt": 15588.3,
+        "equity_total": 58307.3,
+        "equity_parent": 57748.5,
+        "minority_interests": 558.9,
+        "share_capital": 607.2,
+        "revenue": 279252.9,
+        "gross_profit": 42070.6,
+        "operating_profit": 5801.5,
+        "pretax_profit": 19293.0,
+        "net_income": 16599.4,
+        "net_income_parent": 16596.2,
+        "d_and_a": 8121.8,
+        "domestic_sales": 0.0,
+        "export_sales": 0.0,
+        "net_fx_position": -278.4,
+        "capex": -8213.9,
+        "free_cash_flow": 7162.8
+      }
+    },
+    {
+      "period": "FY2023",
+      "values": {
+        "cash": 5207.4,
+        "st_financial_investments": 4882.2,
+        "total_assets": 213872.2,
+        "st_financial_debt": 6726.4,
+        "lt_financial_debt": 25524.9,
+        "equity_total": 100692.3,
+        "equity_parent": 99783.0,
+        "minority_interests": 909.2,
+        "share_capital": 607.2,
+        "revenue": 474200.4,
+        "gross_profit": 74618.8,
+        "operating_profit": 5717.5,
+        "pretax_profit": 31827.7,
+        "net_income": 22299.7,
+        "net_income_parent": 22293.1,
+        "d_and_a": 15004.3,
+        "domestic_sales": 0.0,
+        "export_sales": 0.0,
+        "net_fx_position": 83.6,
+        "capex": -14992.4,
+        "free_cash_flow": 12713.6
+      }
+    },
+    {
+      "period": "FY2024",
+      "values": {
+        "cash": 3684.8,
+        "st_financial_investments": 7100.3,
+        "total_assets": 308708.0,
+        "st_financial_debt": 10662.9,
+        "lt_financial_debt": 37735.8,
+        "equity_total": 155158.1,
+        "equity_parent": 153981.9,
+        "minority_interests": 1176.2,
+        "share_capital": 607.2,
+        "revenue": 680072.9,
+        "gross_profit": 118872.7,
+        "operating_profit": 6939.6,
+        "pretax_profit": 33945.0,
+        "net_income": 24362.9,
+        "net_income_parent": 24328.6,
+        "d_and_a": 22529.9,
+        "domestic_sales": 0.0,
+        "export_sales": 0.0,
+        "net_fx_position": -49.8,
+        "capex": -23179.0,
+        "free_cash_flow": 18683.6
+      }
+    },
+    {
+      "period": "FY2025",
+      "values": {
+        "cash": 4302.2,
+        "st_financial_investments": 13291.1,
+        "total_assets": 420308.3,
+        "st_financial_debt": 16215.9,
+        "lt_financial_debt": 49332.1,
+        "equity_total": 207727.3,
+        "equity_parent": 205850.1,
+        "minority_interests": 1877.2,
+        "share_capital": 600.0,
+        "revenue": 896404.8,
+        "gross_profit": 173356.3,
+        "operating_profit": 19823.7,
+        "pretax_profit": 39275.2,
+        "net_income": 23291.1,
+        "net_income_parent": 23162.9,
+        "d_and_a": 33114.2,
+        "domestic_sales": 0.0,
+        "export_sales": 0.0,
+        "net_fx_position": 353.6,
+        "capex": -25847.6,
+        "free_cash_flow": 24607.9
+      }
+    },
+    {
+      "period": "9M2026",
+      "values": {
+        "cash": 6583.6,
+        "st_financial_investments": 36148.3,
+        "total_assets": 466542.2,
+        "st_financial_debt": 17317.7,
+        "lt_financial_debt": 51635.0,
+        "equity_total": 223575.8,
+        "equity_parent": 221686.6,
+        "minority_interests": 1889.2,
+        "share_capital": 1200.0,
+        "revenue": 720477.8,
+        "gross_profit": 139373.5,
+        "operating_profit": 18301.9,
+        "pretax_profit": 41386.2,
+        "net_income": 26393.8,
+        "net_income_parent": 26151.8,
+        "d_and_a": 23750.3,
+        "domestic_sales": 0.0,
+        "export_sales": 0.0,
+        "net_fx_position": 69.6,
+        "capex": -17910.1,
+        "free_cash_flow": 23114.9
+      }
+    },
+    {
+      "period": "TTM",
+      "values": {
+        "revenue": 951662.1,
+        "gross_profit": 183841.7,
+        "operating_profit": 26769.4,
+        "pretax_profit": 51531.8,
+        "net_income": 34938.4,
+        "net_income_parent": 34716.2,
+        "d_and_a": 30990.6,
+        "domestic_sales": 0.0,
+        "export_sales": 0.0,
+        "capex": -23167.4,
+        "free_cash_flow": 29190.4
+      }
+    },
+    {
+      "period": "LATEST (9M2026)",
+      "values": {
+        "cash": 6583.6,
+        "st_financial_investments": 36148.3,
+        "total_assets": 466542.2,
+        "st_financial_debt": 17317.7,
+        "lt_financial_debt": 51635.0,
+        "equity_total": 223575.8,
+        "equity_parent": 221686.6,
+        "minority_interests": 1889.2,
+        "share_capital": 1200.0,
+        "net_fx_position": 69.6
+      }
+    }
+  ],
+  "ratios": {
+    "pe_ttm": 12.9,
+    "pb": 2.02,
+    "eps_ttm_try": 28.93,
+    "roe_ttm_pct": 15.7,
+    "ebitda_ttm_mn": 57760.0,
+    "net_debt_mn": 26220.8,
+    "net_debt_to_ebitda_ttm": 0.45
+  },
+  "fx_position_note": "Net FX position (incl. hedges) 70 mn TRY (+0% of parent equity): roughly balanced FX position.",
+  "export_share_pct": null,
+  "notes": [
+    "EBITDA = operating profit (incl. other operating income/expense) + D&A, TTM.",
+    "Turkish non-financial companies report under IAS 29 (hyperinflation accounting) from FY2023; periods may be in different measuring units, so year-on-year comparisons and TTM sums are approximate."
+  ],
+  "missing_fields": [
+    "export_share_pct (domestic/export sales split not reported)"
+  ],
+  "not_meaningful": [],
+  "sources": {
+    "financials": "İş Yatırım MaliTablo (financialGroup=1) via isyatirimhisse",
+    "price": "Yahoo Finance via yfinance (unadjusted close)",
+    "description_name": "Yahoo Finance company profile via yfinance"
+  }
+}

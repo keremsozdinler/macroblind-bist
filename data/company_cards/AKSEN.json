@@ -1,0 +1,202 @@
+{
+  "ticker": "AKSEN",
+  "name": "Aksa Enerji Üretim A.S.",
+  "sector": "energy_refining",
+  "sector_label": "Energy / refining",
+  "statement_layout": "industrial",
+  "snapshot_date": "2026-12-04",
+  "currency": "TRY",
+  "units": "TRY millions unless stated otherwise",
+  "description": "Aksa Enerji Üretim A.S., an independent power producer, produces and sells electricity in Turkey, Asia, and Africa. The company produces energy from coal, fuel oil, biogas, natural gas, wind, sun, and hydroelectricity. It also engages in construction, leasing, and operation of electricity power plants.",
+  "price": {
+    "date": "2026-12-04",
+    "close_try": 62.2
+  },
+  "shares_outstanding_mn": 1226.3,
+  "market_cap_mn": 76278.2,
+  "financials": [
+    {
+      "period": "FY2022",
+      "values": {
+        "cash": 1544.5,
+        "st_financial_investments": 504.9,
+        "total_assets": 55203.7,
+        "st_financial_debt": 7815.2,
+        "lt_financial_debt": 6368.9,
+        "equity_total": 32414.2,
+        "equity_parent": 29529.9,
+        "minority_interests": 2884.3,
+        "share_capital": 1226.3,
+        "revenue": 87101.7,
+        "gross_profit": 10591.0,
+        "operating_profit": 10437.4,
+        "pretax_profit": 8156.9,
+        "net_income": 6276.6,
+        "net_income_parent": 5581.6,
+        "d_and_a": 2395.3,
+        "domestic_sales": 78583.6,
+        "export_sales": 8518.1,
+        "net_fx_position": 1451.9,
+        "capex": -3355.5,
+        "free_cash_flow": -2206.8
+      }
+    },
+    {
+      "period": "FY2023",
+      "values": {
+        "cash": 1147.7,
+        "st_financial_investments": 1265.2,
+        "total_assets": 80573.1,
+        "st_financial_debt": 11850.7,
+        "lt_financial_debt": 7554.1,
+        "equity_total": 50006.9,
+        "equity_parent": 45810.5,
+        "minority_interests": 4196.4,
+        "share_capital": 1226.3,
+        "revenue": 50781.7,
+        "gross_profit": 10417.6,
+        "operating_profit": 9787.8,
+        "pretax_profit": 10310.9,
+        "net_income": 8815.6,
+        "net_income_parent": 7935.9,
+        "d_and_a": 2233.5,
+        "domestic_sales": 39390.5,
+        "export_sales": 11391.2,
+        "net_fx_position": 5449.7,
+        "capex": -2629.8,
+        "free_cash_flow": 1510.1
+      }
+    },
+    {
+      "period": "FY2024",
+      "values": {
+        "cash": 1380.1,
+        "st_financial_investments": 0.0,
+        "total_assets": 108344.2,
+        "st_financial_debt": 17454.3,
+        "lt_financial_debt": 19414.2,
+        "equity_total": 58288.2,
+        "equity_parent": 53202.2,
+        "minority_interests": 5086.0,
+        "share_capital": 1226.3,
+        "revenue": 41412.8,
+        "gross_profit": 8754.3,
+        "operating_profit": 7083.9,
+        "pretax_profit": 6150.1,
+        "net_income": 3859.1,
+        "net_income_parent": 2627.4,
+        "d_and_a": 2638.3,
+        "domestic_sales": 29403.2,
+        "export_sales": 12009.6,
+        "net_fx_position": 5438.2,
+        "capex": -24262.3,
+        "free_cash_flow": -7857.2
+      }
+    },
+    {
+      "period": "FY2025",
+      "values": {
+        "cash": 8105.6,
+        "st_financial_investments": 0.0,
+        "total_assets": 161103.2,
+        "st_financial_debt": 24570.8,
+        "lt_financial_debt": 43087.3,
+        "equity_total": 80968.9,
+        "equity_parent": 74043.0,
+        "minority_interests": 6925.8,
+        "share_capital": 1226.3,
+        "revenue": 52692.2,
+        "gross_profit": 13108.9,
+        "operating_profit": 11927.5,
+        "pretax_profit": 9344.0,
+        "net_income": 5408.5,
+        "net_income_parent": 4540.5,
+        "d_and_a": 4086.5,
+        "domestic_sales": 36872.1,
+        "export_sales": 15820.2,
+        "net_fx_position": 1889.2,
+        "capex": -22457.5,
+        "free_cash_flow": -11561.9
+      }
+    },
+    {
+      "period": "9M2026",
+      "values": {
+        "cash": 3770.3,
+        "st_financial_investments": 0.0,
+        "total_assets": 171597.6,
+        "st_financial_debt": 29138.7,
+        "lt_financial_debt": 47827.2,
+        "equity_total": 80052.1,
+        "equity_parent": 73236.7,
+        "minority_interests": 6815.4,
+        "share_capital": 1226.3,
+        "revenue": 35399.3,
+        "gross_profit": 11068.2,
+        "operating_profit": 9729.4,
+        "pretax_profit": 5835.4,
+        "net_income": 3627.9,
+        "net_income_parent": 2813.8,
+        "d_and_a": 3797.0,
+        "domestic_sales": 16218.7,
+        "export_sales": 19180.6,
+        "net_fx_position": -163.5,
+        "capex": -16140.0,
+        "free_cash_flow": -11166.6
+      }
+    },
+    {
+      "period": "TTM",
+      "values": {
+        "revenue": 47734.3,
+        "gross_profit": 14149.2,
+        "operating_profit": 12578.5,
+        "pretax_profit": 9425.7,
+        "net_income": 5322.7,
+        "net_income_parent": 4228.0,
+        "d_and_a": 4888.6,
+        "domestic_sales": 24728.5,
+        "export_sales": 23005.8,
+        "capex": -24093.4,
+        "free_cash_flow": -13801.2
+      }
+    },
+    {
+      "period": "LATEST (9M2026)",
+      "values": {
+        "cash": 3770.3,
+        "st_financial_investments": 0.0,
+        "total_assets": 171597.6,
+        "st_financial_debt": 29138.7,
+        "lt_financial_debt": 47827.2,
+        "equity_total": 80052.1,
+        "equity_parent": 73236.7,
+        "minority_interests": 6815.4,
+        "share_capital": 1226.3,
+        "net_fx_position": -163.5
+      }
+    }
+  ],
+  "ratios": {
+    "pe_ttm": 18.0,
+    "pb": 1.04,
+    "eps_ttm_try": 3.45,
+    "roe_ttm_pct": 5.8,
+    "ebitda_ttm_mn": 17467.1,
+    "net_debt_mn": 73195.6,
+    "net_debt_to_ebitda_ttm": 4.19
+  },
+  "fx_position_note": "Net FX position (incl. hedges) -163 mn TRY (-0% of parent equity): roughly balanced FX position.",
+  "export_share_pct": 48.2,
+  "notes": [
+    "EBITDA = operating profit (incl. other operating income/expense) + D&A, TTM.",
+    "Turkish non-financial companies report under IAS 29 (hyperinflation accounting) from FY2023; periods may be in different measuring units, so year-on-year comparisons and TTM sums are approximate."
+  ],
+  "missing_fields": [],
+  "not_meaningful": [],
+  "sources": {
+    "financials": "İş Yatırım MaliTablo (financialGroup=1) via isyatirimhisse",
+    "price": "Yahoo Finance via yfinance (unadjusted close)",
+    "description_name": "Yahoo Finance company profile via yfinance"
+  }
+}

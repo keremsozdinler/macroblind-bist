@@ -1,0 +1,202 @@
+{
+  "ticker": "TOASO",
+  "name": "Tofas Türk Otomobil Fabrikasi Anonim Sirketi",
+  "sector": "auto_durables_exporters",
+  "sector_label": "Automotive / consumer durables (exporter)",
+  "statement_layout": "industrial",
+  "snapshot_date": "2026-12-04",
+  "currency": "TRY",
+  "units": "TRY millions unless stated otherwise",
+  "description": "Tofas Türk Otomobil Fabrikasi Anonim Sirketi engages in manufacturing, exporting, and selling passenger cars\nand light commercial vehicles in Turkey. It also produces various automotive spare parts, as well as trades in automobile and spare parts; and provides consumer financing and insurance services. The company offers its products under the Peugeout, Citroen, Opel, Fiat, Jeep, Alfa Romeo, DS, Maserati, Ferrari, and Transit brands.",
+  "price": {
+    "date": "2026-12-04",
+    "close_try": 248.9
+  },
+  "shares_outstanding_mn": 500.0,
+  "market_cap_mn": 124450.0,
+  "financials": [
+    {
+      "period": "FY2022",
+      "values": {
+        "cash": 19804.4,
+        "st_financial_investments": 0.0,
+        "total_assets": 73799.1,
+        "st_financial_debt": 8355.3,
+        "lt_financial_debt": 3112.5,
+        "equity_total": 25849.1,
+        "equity_parent": 25849.1,
+        "minority_interests": 0.0,
+        "share_capital": 500.0,
+        "revenue": 124019.1,
+        "gross_profit": 16009.9,
+        "operating_profit": 9250.6,
+        "pretax_profit": 10778.4,
+        "net_income": 9374.0,
+        "net_income_parent": 9374.0,
+        "d_and_a": 7293.6,
+        "domestic_sales": 64405.0,
+        "export_sales": 56580.7,
+        "net_fx_position": 2687.3,
+        "capex": -1493.9,
+        "free_cash_flow": 18466.3
+      }
+    },
+    {
+      "period": "FY2023",
+      "values": {
+        "cash": 35828.3,
+        "st_financial_investments": 58.9,
+        "total_assets": 113578.9,
+        "st_financial_debt": 9728.6,
+        "lt_financial_debt": 7352.5,
+        "equity_total": 53246.3,
+        "equity_parent": 53246.3,
+        "minority_interests": 0.0,
+        "share_capital": 500.0,
+        "revenue": 184228.8,
+        "gross_profit": 33437.1,
+        "operating_profit": 20224.6,
+        "pretax_profit": 26459.6,
+        "net_income": 21777.3,
+        "net_income_parent": 21777.3,
+        "d_and_a": 5674.4,
+        "domestic_sales": 140780.7,
+        "export_sales": 36274.7,
+        "net_fx_position": 7114.6,
+        "capex": -2966.5,
+        "free_cash_flow": 9233.0
+      }
+    },
+    {
+      "period": "FY2024",
+      "values": {
+        "cash": 25806.5,
+        "st_financial_investments": 106.3,
+        "total_assets": 119975.9,
+        "st_financial_debt": 14315.8,
+        "lt_financial_debt": 22204.4,
+        "equity_total": 61652.4,
+        "equity_parent": 61652.4,
+        "minority_interests": 0.0,
+        "share_capital": 500.0,
+        "revenue": 157419.7,
+        "gross_profit": 17502.8,
+        "operating_profit": 5395.9,
+        "pretax_profit": 6400.6,
+        "net_income": 6834.5,
+        "net_income_parent": 6834.5,
+        "d_and_a": 8114.8,
+        "domestic_sales": 122719.7,
+        "export_sales": 26950.4,
+        "net_fx_position": 3664.3,
+        "capex": -7595.9,
+        "free_cash_flow": -18419.4
+      }
+    },
+    {
+      "period": "FY2025",
+      "values": {
+        "cash": 24822.8,
+        "st_financial_investments": 212.9,
+        "total_assets": 215720.5,
+        "st_financial_debt": 20206.0,
+        "lt_financial_debt": 46513.8,
+        "equity_total": 74629.2,
+        "equity_parent": 74629.2,
+        "minority_interests": 0.0,
+        "share_capital": 500.0,
+        "revenue": 397086.0,
+        "gross_profit": 25643.3,
+        "operating_profit": 4481.8,
+        "pretax_profit": 10987.4,
+        "net_income": 10385.4,
+        "net_income_parent": 10385.4,
+        "d_and_a": 9300.1,
+        "domestic_sales": 344314.3,
+        "export_sales": 44533.7,
+        "net_fx_position": -9668.7,
+        "capex": -8568.4,
+        "free_cash_flow": -21177.7
+      }
+    },
+    {
+      "period": "9M2026",
+      "values": {
+        "cash": 18048.7,
+        "st_financial_investments": 236.6,
+        "total_assets": 212199.2,
+        "st_financial_debt": 32438.3,
+        "lt_financial_debt": 37203.3,
+        "equity_total": 72780.9,
+        "equity_parent": 72780.9,
+        "minority_interests": 0.0,
+        "share_capital": 500.0,
+        "revenue": 293540.8,
+        "gross_profit": 22807.2,
+        "operating_profit": 5552.5,
+        "pretax_profit": 12121.5,
+        "net_income": 10972.7,
+        "net_income_parent": 10972.7,
+        "d_and_a": 4016.2,
+        "domestic_sales": 234614.4,
+        "export_sales": 57025.5,
+        "net_fx_position": -19091.3,
+        "capex": -8506.9,
+        "free_cash_flow": -7414.6
+      }
+    },
+    {
+      "period": "TTM",
+      "values": {
+        "revenue": 444838.1,
+        "gross_profit": 33653.8,
+        "operating_profit": 10659.6,
+        "pretax_profit": 19078.3,
+        "net_income": 17556.0,
+        "net_income_parent": 17556.0,
+        "d_and_a": 5852.3,
+        "domestic_sales": 367107.9,
+        "export_sales": 76022.8,
+        "capex": -12124.5,
+        "free_cash_flow": -35677.3
+      }
+    },
+    {
+      "period": "LATEST (9M2026)",
+      "values": {
+        "cash": 18048.7,
+        "st_financial_investments": 236.6,
+        "total_assets": 212199.2,
+        "st_financial_debt": 32438.3,
+        "lt_financial_debt": 37203.3,
+        "equity_total": 72780.9,
+        "equity_parent": 72780.9,
+        "minority_interests": 0.0,
+        "share_capital": 500.0,
+        "net_fx_position": -19091.3
+      }
+    }
+  ],
+  "ratios": {
+    "pe_ttm": 7.1,
+    "pb": 1.71,
+    "eps_ttm_try": 35.11,
+    "roe_ttm_pct": 24.1,
+    "ebitda_ttm_mn": 16512.0,
+    "net_debt_mn": 51356.2,
+    "net_debt_to_ebitda_ttm": 3.11
+  },
+  "fx_position_note": "Net FX position (incl. hedges) -19,091 mn TRY (-26% of parent equity): net short FX (FX liabilities exceed FX assets).",
+  "export_share_pct": 17.2,
+  "notes": [
+    "EBITDA = operating profit (incl. other operating income/expense) + D&A, TTM.",
+    "Turkish non-financial companies report under IAS 29 (hyperinflation accounting) from FY2023; periods may be in different measuring units, so year-on-year comparisons and TTM sums are approximate."
+  ],
+  "missing_fields": [],
+  "not_meaningful": [],
+  "sources": {
+    "financials": "İş Yatırım MaliTablo (financialGroup=1) via isyatirimhisse",
+    "price": "Yahoo Finance via yfinance (unadjusted close)",
+    "description_name": "Yahoo Finance company profile via yfinance"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "ticker": "THYAO",
+  "name": "Türk Hava Yollari Anonim Ortakligi",
+  "sector": "airlines",
+  "sector_label": "Airlines",
+  "statement_layout": "industrial",
+  "snapshot_date": "2026-12-04",
+  "currency": "TRY",
+  "units": "TRY millions unless stated otherwise",
+  "description": "Türk Hava Yollari Anonim Ortakligi provides air transport and aircraft technical maintenance services in Turkey and internationally. The company offers domestic and international passenger and cargo air transportation services; repair and maintenance; technical and infrastructure support services related to aviation sector; informatics and technology; cargo and courier transportation; support services; security services; payment systems; health services; management of various investment projects; cabin interior production; catering services; aviation ground handling services; aviation fuel services; It is also involved engine maintenance; and reverse thrust and engine nacelle services, as well as sports activities. The company was incorporated in 1933 and is headquartered in Istanbul, Turkey.",
+  "price": {
+    "date": "2026-12-04",
+    "close_try": 317.25
+  },
+  "shares_outstanding_mn": 1380.0,
+  "market_cap_mn": 437805.0,
+  "financials": [
+    {
+      "period": "FY2022",
+      "values": {
+        "cash": 76192.0,
+        "st_financial_investments": 11705.0,
+        "total_assets": 578571.0,
+        "st_financial_debt": 70184.0,
+        "lt_financial_debt": 192799.0,
+        "equity_total": 181427.0,
+        "equity_parent": 181422.0,
+        "minority_interests": 5.0,
+        "share_capital": 1380.0,
+        "revenue": 311169.0,
+        "gross_profit": 75641.0,
+        "operating_profit": 48811.0,
+        "pretax_profit": 51403.0,
+        "net_income": 47432.0,
+        "net_income_parent": 47429.0,
+        "d_and_a": 30953.0,
+        "domestic_sales": 21162.0,
+        "export_sales": 283998.0,
+        "net_fx_position": -112510.0,
+        "capex": -15274.0,
+        "free_cash_flow": 90252.0
+      }
+    },
+    {
+      "period": "FY2023",
+      "values": {
+        "cash": 20115.0,
+        "st_financial_investments": 157311.0,
+        "total_assets": 1048943.0,
+        "st_financial_debt": 109810.0,
+        "lt_financial_debt": 310362.0,
+        "equity_total": 457112.0,
+        "equity_parent": 457257.0,
+        "minority_interests": -145.0,
+        "share_capital": 1380.0,
+        "revenue": 504398.0,
+        "gross_profit": 119446.0,
+        "operating_profit": 71425.0,
+        "pretax_profit": 91282.0,
+        "net_income": 162998.0,
+        "net_income_parent": 163003.0,
+        "d_and_a": 48474.0,
+        "domestic_sales": 36078.0,
+        "export_sales": 453309.0,
+        "net_fx_position": -177045.0,
+        "capex": -24549.0,
+        "free_cash_flow": 14645.0
+      }
+    },
+    {
+      "period": "FY2024",
+      "values": {
+        "cash": 125646.2,
+        "st_financial_investments": 154492.2,
+        "total_assets": 1831976.9,
+        "st_financial_debt": 170696.7,
+        "lt_financial_debt": 470595.9,
+        "equity_total": 890083.5,
+        "equity_parent": 889919.9,
+        "minority_interests": 163.6,
+        "share_capital": 1380.0,
+        "revenue": 975710.7,
+        "gross_profit": 187055.6,
+        "operating_profit": 105228.3,
+        "pretax_profit": 158930.8,
+        "net_income": 148375.6,
+        "net_income_parent": 148403.1,
+        "d_and_a": 94643.0,
+        "domestic_sales": 76314.2,
+        "export_sales": 867894.7,
+        "net_fx_position": -227623.1,
+        "capex": -56936.9,
+        "free_cash_flow": 190557.0
+      }
+    },
+    {
+      "period": "FY2025",
+      "values": {
+        "cash": 106956.3,
+        "st_financial_investments": 227167.3,
+        "total_assets": 2482297.8,
+        "st_financial_debt": 201935.9,
+        "lt_financial_debt": 748162.1,
+        "equity_total": 1132848.1,
+        "equity_parent": 1132805.8,
+        "minority_interests": 42.3,
+        "share_capital": 1380.0,
+        "revenue": 1187816.2,
+        "gross_profit": 193387.9,
+        "operating_profit": 112045.9,
+        "pretax_profit": 171033.1,
+        "net_income": 146839.8,
+        "net_income_parent": 146952.9,
+        "d_and_a": 117706.0,
+        "domestic_sales": 97.8,
+        "export_sales": 1045.3,
+        "net_fx_position": -345160.5,
+        "capex": -95495.5,
+        "free_cash_flow": 51149.1
+      }
+    },
+    {
+      "period": "9M2026",
+      "values": {
+        "cash": 85290.0,
+        "st_financial_investments": 229277.0,
+        "total_assets": 2583379.0,
+        "st_financial_debt": 198276.0,
+        "lt_financial_debt": 813564.0,
+        "equity_total": 1135049.0,
+        "equity_parent": 1135117.0,
+        "minority_interests": -68.0,
+        "share_capital": 1380.0,
+        "revenue": 981030.0,
+        "gross_profit": 110381.0,
+        "operating_profit": 39026.0,
+        "pretax_profit": 79172.0,
+        "net_income": 80228.0,
+        "net_income_parent": 80330.0,
+        "d_and_a": 92559.0,
+        "domestic_sales": 100649.0,
+        "export_sales": 846201.0,
+        "net_fx_position": -355567.0,
+        "capex": -82038.0,
+        "free_cash_flow": 24314.0
+      }
+    },
+    {
+      "period": "TTM",
+      "values": {
+        "revenue": 1478021.2,
+        "gross_profit": 185081.9,
+        "operating_profit": 83464.9,
+        "pretax_profit": 156145.1,
+        "net_income": 146116.8,
+        "net_income_parent": 146218.9,
+        "d_and_a": 142503.0,
+        "domestic_sales": 26408.8,
+        "export_sales": 255992.3,
+        "capex": -125870.5,
+        "free_cash_flow": -4966.9
+      }
+    },
+    {
+      "period": "LATEST (9M2026)",
+      "values": {
+        "cash": 85290.0,
+        "st_financial_investments": 229277.0,
+        "total_assets": 2583379.0,
+        "st_financial_debt": 198276.0,
+        "lt_financial_debt": 813564.0,
+        "equity_total": 1135049.0,
+        "equity_parent": 1135117.0,
+        "minority_interests": -68.0,
+        "share_capital": 1380.0,
+        "net_fx_position": -355567.0
+      }
+    }
+  ],
+  "ratios": {
+    "pe_ttm": 3.0,
+    "pb": 0.39,
+    "eps_ttm_try": 105.96,
+    "roe_ttm_pct": 12.9,
+    "ebitda_ttm_mn": 225967.9,
+    "net_debt_mn": 697273.0,
+    "net_debt_to_ebitda_ttm": 3.09
+  },
+  "fx_position_note": "Net FX position (incl. hedges) -355,567 mn TRY (-31% of parent equity): net short FX (FX liabilities exceed FX assets).",
+  "export_share_pct": 90.6,
+  "notes": [
+    "EBITDA = operating profit (incl. other operating income/expense) + D&A, TTM.",
+    "Turkish non-financial companies report under IAS 29 (hyperinflation accounting) from FY2023; periods may be in different measuring units, so year-on-year comparisons and TTM sums are approximate."
+  ],
+  "missing_fields": [],
+  "not_meaningful": [],
+  "sources": {
+    "financials": "İş Yatırım MaliTablo (financialGroup=1) via isyatirimhisse",
+    "price": "Yahoo Finance via yfinance (unadjusted close)",
+    "description_name": "Yahoo Finance company profile via yfinance"
+  }
+}

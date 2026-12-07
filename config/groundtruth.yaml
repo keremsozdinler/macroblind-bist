@@ -1,0 +1,17 @@
+# Event-study settings (SPEC §3.6-B).
+sample_start: "2018-01-01"
+sample_end: "2025-12-31"
+market_index: XU100.IS          # Yahoo symbol for BIST-100
+usdtry_symbol: TRY=X            # Yahoo USD/TRY
+windows_days: [1, 3]            # 1-day: close(t-1)->close(t); 3-day: close(t-1)->close(t+2)
+bootstrap_reps: 2000
+bootstrap_seed: 20261206
+
+# FX shock events (β_kur): BIST trading days on which USD/TRY moved by at least this much
+# (absolute daily % change). Chosen to give a reasonably sized event sample; report it.
+fx_event_threshold_pct: 2.0
+
+# Rate (β_faiz) and CPI (β_enf) surprises come from data/events/ppk_surprises.csv and
+# data/events/cpi_surprises.csv (expectations from the EVDS Survey of Market Participants).
+# Events flagged `exclude: true` in those files (e.g. the June 2018 operational framework
+# change) are dropped.

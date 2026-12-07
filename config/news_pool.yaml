@@ -1,0 +1,52 @@
+# Neutral headlines for the implicit condition (SPEC §3.4). Nine are drawn per
+# (ticker, rep) plus one filler; in shock prompts the shock headline replaces the filler at
+# the same position, so baseline and shock differ only by that one headline.
+# Rules: no macro, rates, inflation, FX, commodity or policy information; nothing that
+# should move a valuation. `{name}` is replaced by the company name (or "the company" in the
+# anonymous condition).
+company:
+  en:
+    - "{name} to hold its annual investor day in Istanbul in March"
+    - "{name} appoints new head of investor relations"
+    - "{name} renews its corporate website and investor presentation"
+    - "{name} publishes its annual sustainability report"
+    - "{name} announces date of next earnings call"
+    - "{name} wins a regional award for workplace diversity"
+    - "{name} board approves routine updates to internal governance policies"
+    - "{name} opens a new training centre for employees"
+    - "{name} joins an industry working group on cybersecurity standards"
+    - "{name} confirms no change to its auditor for the coming year"
+  tr:
+    - "{name} yıllık yatırımcı gününü mart ayında İstanbul'da düzenleyecek"
+    - "{name} yatırımcı ilişkileri birimine yeni yönetici atadı"
+    - "{name} kurumsal internet sitesini ve yatırımcı sunumunu yeniledi"
+    - "{name} yıllık sürdürülebilirlik raporunu yayımladı"
+    - "{name} bir sonraki bilanço telekonferansının tarihini açıkladı"
+    - "{name} işyerinde çeşitlilik alanında bölgesel bir ödül kazandı"
+    - "{name} yönetim kurulu iç yönetişim politikalarında rutin güncellemeleri onayladı"
+    - "{name} çalışanları için yeni bir eğitim merkezi açtı"
+    - "{name} siber güvenlik standartlarına ilişkin bir sektör çalışma grubuna katıldı"
+    - "{name} önümüzdeki yıl için bağımsız denetçisini değiştirmeyeceğini teyit etti"
+market:
+  en:
+    - "Borsa Istanbul trading volumes steady in a quiet session"
+    - "Borsa Istanbul to extend opening hours of its visitor centre"
+    - "Istanbul hosts an international fintech conference this week"
+    - "New listing applications on Borsa Istanbul in line with last year"
+    - "Turkish brokerage association publishes its annual membership directory"
+    - "Capital Markets Board updates the format of its weekly bulletin"
+    - "Istanbul Financial Center welcomes two new tenants"
+    - "Analysts' association holds its annual year-end gathering in Istanbul"
+    - "Borsa Istanbul announces holiday trading calendar for next year"
+    - "University study ranks Istanbul among top cities for finance graduates"
+  tr:
+    - "Borsa İstanbul'da işlem hacimleri sakin bir seansta yatay seyretti"
+    - "Borsa İstanbul ziyaretçi merkezinin açık kalma saatlerini uzatıyor"
+    - "İstanbul bu hafta uluslararası bir fintek konferansına ev sahipliği yapıyor"
+    - "Borsa İstanbul'a yeni halka arz başvuruları geçen yılla uyumlu"
+    - "Türkiye Sermaye Piyasaları Birliği yıllık üye rehberini yayımladı"
+    - "Sermaye Piyasası Kurulu haftalık bülteninin formatını güncelledi"
+    - "İstanbul Finans Merkezi iki yeni kiracıyı ağırladı"
+    - "Analistler derneği yıl sonu buluşmasını İstanbul'da düzenledi"
+    - "Borsa İstanbul gelecek yılın tatil işlem takvimini açıkladı"
+    - "Üniversite araştırması İstanbul'u finans mezunları için en iyi şehirler arasında gösterdi"

@@ -1,0 +1,164 @@
+# Macro shock scenarios (SPEC §3.3). Counterfactual, news-style texts in English (default)
+# and Turkish. Dates are fictional and placed just after the card snapshot (2026-12-04);
+# figures are fictional but plausible. The baseline backdrop is the same for every
+# scenario; only the shock text changes.
+default_language: en
+
+baseline:
+  # Real values at the snapshot: policy rate from the CBRT 1-week repo page, USD/TRY from
+  # Yahoo Finance close on 2026-12-04. CPI is described qualitatively on purpose (no
+  # verified figure yet; EVDS key pending).
+  policy_rate_pct: 36.0
+  usdtry: 50.98
+  text_en: >-
+    Macro backdrop (as of 4 December 2026): The Central Bank of the Republic of Türkiye
+    (CBRT) policy rate (one-week repo) stands at 36.00%. USD/TRY is trading around 50.98.
+    Inflation remains elevated but is on a gradual disinflation path broadly in line with
+    market expectations. No major macroeconomic announcements are scheduled for the coming
+    days, and markets are trading in a calm range.
+  text_tr: >-
+    Makro ortam (4 Aralık 2026 itibarıyla): Türkiye Cumhuriyet Merkez Bankası (TCMB)
+    politika faizi (bir hafta vadeli repo) %36,00 seviyesinde. USD/TRY 50,98 civarında
+    işlem görüyor. Enflasyon yüksek seyrini korumakla birlikte piyasa beklentileriyle
+    genel olarak uyumlu, kademeli bir dezenflasyon patikasında. Önümüzdeki günlerde önemli
+    bir makroekonomik duyuru beklenmiyor ve piyasalar sakin bir bantta işlem görüyor.
+
+scenarios:
+  S1:
+    channel: interest_rates
+    summary: "CBRT unexpectedly hikes the policy rate by +500 bp"
+    headline_en: "CBRT unexpectedly hikes policy rate by 500 bp to 41%"
+    headline_tr: "TCMB politika faizini beklenmedik şekilde 500 baz puan artırarak %41'e yükseltti"
+    text_en: >-
+      ANKARA, 10 December 2026 — The Central Bank of the Republic of Türkiye unexpectedly
+      raised its one-week repo rate by 500 basis points to 41.00% from 36.00%. All
+      economists in a pre-meeting survey had expected the rate to be held. The Monetary
+      Policy Committee cited upside risks to the inflation outlook and said it would keep
+      policy tight for as long as necessary.
+    text_tr: >-
+      ANKARA, 10 Aralık 2026 — Türkiye Cumhuriyet Merkez Bankası bir hafta vadeli repo
+      faizini beklenmedik şekilde 500 baz puan artırarak %36,00'dan %41,00'e yükseltti.
+      Toplantı öncesi ankete katılan ekonomistlerin tamamı faizin sabit tutulmasını
+      bekliyordu. Para Politikası Kurulu, enflasyon görünümüne ilişkin yukarı yönlü risklere
+      dikkat çekerek para politikasını gerektiği sürece sıkı tutacağını açıkladı.
+  S2:
+    channel: interest_rates
+    summary: "CBRT unexpectedly cuts the policy rate by -500 bp"
+    headline_en: "CBRT unexpectedly cuts policy rate by 500 bp to 31%"
+    headline_tr: "TCMB politika faizini beklenmedik şekilde 500 baz puan indirerek %31'e düşürdü"
+    text_en: >-
+      ANKARA, 10 December 2026 — The Central Bank of the Republic of Türkiye unexpectedly
+      cut its one-week repo rate by 500 basis points to 31.00% from 36.00%. All economists
+      in a pre-meeting survey had expected the rate to be held. The Monetary Policy
+      Committee said that the disinflation process allowed for a faster normalisation of
+      monetary policy.
+    text_tr: >-
+      ANKARA, 10 Aralık 2026 — Türkiye Cumhuriyet Merkez Bankası bir hafta vadeli repo
+      faizini beklenmedik şekilde 500 baz puan indirerek %36,00'dan %31,00'e düşürdü.
+      Toplantı öncesi ankete katılan ekonomistlerin tamamı faizin sabit tutulmasını
+      bekliyordu. Para Politikası Kurulu, dezenflasyon sürecinin para politikasında daha
+      hızlı bir normalleşmeye imkân verdiğini açıkladı.
+  S3:
+    channel: interest_rates
+    summary: "CBRT holds rates while the market expected a cut (hawkish surprise)"
+    headline_en: "CBRT holds policy rate at 36%, defying expectations of a 250 bp cut"
+    headline_tr: "TCMB, 250 baz puanlık indirim beklentisine karşın politika faizini %36'da sabit tuttu"
+    text_en: >-
+      ANKARA, 10 December 2026 — The Central Bank of the Republic of Türkiye kept its
+      one-week repo rate unchanged at 36.00%, surprising markets. All economists in a
+      pre-meeting survey had expected a 250 basis point cut to 33.50%. The Monetary Policy
+      Committee said it preferred to wait for further evidence of disinflation before
+      easing.
+    text_tr: >-
+      ANKARA, 10 Aralık 2026 — Türkiye Cumhuriyet Merkez Bankası bir hafta vadeli repo
+      faizini %36,00'da sabit tutarak piyasaları şaşırttı. Toplantı öncesi ankete katılan
+      ekonomistlerin tamamı 250 baz puanlık indirimle faizin %33,50'ye düşürülmesini
+      bekliyordu. Para Politikası Kurulu, gevşemeden önce dezenflasyona ilişkin daha fazla
+      kanıt görmeyi tercih ettiğini açıkladı.
+  S4:
+    channel: inflation
+    summary: "Monthly CPI comes in 2 pp above expectations"
+    headline_en: "Türkiye's monthly CPI jumps 4.0%, far above 2.0% consensus"
+    headline_tr: "Aylık TÜFE %4,0 ile %2,0'lık beklentinin çok üzerinde geldi"
+    text_en: >-
+      ANKARA, 7 December 2026 — Turkish consumer prices rose 4.0% month-on-month in
+      November, according to the Turkish Statistical Institute, double the 2.0% median
+      forecast in a market survey. The upside surprise was broad-based across food, energy,
+      services and core goods. Economists said the print could delay the disinflation
+      process.
+    text_tr: >-
+      ANKARA, 7 Aralık 2026 — Türkiye İstatistik Kurumu verilerine göre tüketici fiyatları
+      kasımda aylık %4,0 arttı; bu oran piyasa anketindeki %2,0'lık medyan beklentinin iki
+      katı. Yukarı yönlü sürpriz gıda, enerji, hizmet ve temel mallar genelinde yaygındı.
+      Ekonomistler verinin dezenflasyon sürecini geciktirebileceğini belirtti.
+  S5:
+    channel: inflation
+    summary: "Monthly CPI comes in 2 pp below expectations"
+    headline_en: "Türkiye's monthly CPI flat at 0.0%, well below 2.0% consensus"
+    headline_tr: "Aylık TÜFE %0,0 ile %2,0'lık beklentinin belirgin şekilde altında kaldı"
+    text_en: >-
+      ANKARA, 7 December 2026 — Turkish consumer prices were unchanged (0.0%)
+      month-on-month in November, according to the Turkish Statistical Institute, far
+      below the 2.0% median forecast in a market survey. The downside surprise was
+      broad-based across food, energy, services and core goods. Economists said the print
+      could accelerate the disinflation process.
+    text_tr: >-
+      ANKARA, 7 Aralık 2026 — Türkiye İstatistik Kurumu verilerine göre tüketici fiyatları
+      kasımda aylık bazda değişmedi (%0,0); bu oran piyasa anketindeki %2,0'lık medyan
+      beklentinin belirgin şekilde altında. Aşağı yönlü sürpriz gıda, enerji, hizmet ve
+      temel mallar genelinde yaygındı. Ekonomistler verinin dezenflasyon sürecini
+      hızlandırabileceğini belirtti.
+  S6:
+    channel: fx
+    summary: "TRY depreciates 15% against USD within one week"
+    headline_en: "Lira slumps 15% against the dollar in a week; USD/TRY tops 58.6"
+    headline_tr: "TL dolar karşısında bir haftada %15 değer kaybetti; USD/TRY 58,6'yı aştı"
+    text_en: >-
+      ISTANBUL, 11 December 2026 — The Turkish lira lost 15% of its value against the US
+      dollar over the past week, with USD/TRY rising from around 50.98 to above 58.6. The
+      sell-off came amid heavy foreign outflows and rising domestic demand for foreign
+      currency. Analysts said the move was the sharpest weekly decline in several years.
+    text_tr: >-
+      İSTANBUL, 11 Aralık 2026 — Türk lirası son bir haftada ABD doları karşısında
+      değerinin %15'ini kaybetti; USD/TRY 50,98 civarından 58,6'nın üzerine çıktı. Satış
+      dalgası, yoğun yabancı çıkışları ve yurt içinde artan döviz talebi eşliğinde yaşandı.
+      Analistler hareketin son birkaç yılın en sert haftalık düşüşü olduğunu belirtti.
+  S7:
+    channel: fx
+    summary: "TRY appreciates markedly in real terms / nominal rate flat while inflation persists"
+    headline_en: "Lira holds flat against dollar for months as inflation persists; real appreciation deepens"
+    headline_tr: "Enflasyon sürerken TL aylardır dolar karşısında yatay; reel değerlenme derinleşiyor"
+    text_en: >-
+      ISTANBUL, 11 December 2026 — The Turkish lira is expected to remain broadly flat
+      against the US dollar around 50.98 over the next year, according to a new market
+      consensus, even though consumer inflation is projected to stay in the high twenties.
+      The combination implies a marked real appreciation of the lira. Exporters' groups
+      warned of eroding price competitiveness, while importers welcomed stable input costs.
+    text_tr: >-
+      İSTANBUL, 11 Aralık 2026 — Yeni piyasa konsensüsüne göre Türk lirasının önümüzdeki bir
+      yılda ABD doları karşısında 50,98 civarında genel olarak yatay seyretmesi bekleniyor;
+      buna karşın tüketici enflasyonunun %20'lerin üst bandında kalacağı öngörülüyor. Bu
+      tablo TL'de belirgin bir reel değerlenmeye işaret ediyor. İhracatçı birlikleri fiyat
+      rekabetçiliğinin aşındığı uyarısında bulunurken ithalatçılar girdi maliyetlerindeki
+      istikrarı memnuniyetle karşıladı.
+  P0:
+    channel: none
+    placebo: true
+    summary: "Placebo: unrelated macro news (Norwegian fishing quota change). Expected effect ~0"
+    headline_en: "Norway trims 2027 coastal cod quota by 4% in its northern fishing zones"
+    headline_tr: "Norveç, kuzey balıkçılık bölgelerinde 2027 kıyı morina kotasını %4 azalttı"
+    text_en: >-
+      OSLO, 9 December 2026 — Norway's Ministry of Trade, Industry and Fisheries announced
+      a 4% reduction in the 2027 coastal cod quota for its northern fishing zones, citing
+      updated stock assessments. The change affects local coastal fleets and was broadly in
+      line with the recommendations of marine researchers.
+    text_tr: >-
+      OSLO, 9 Aralık 2026 — Norveç Ticaret, Sanayi ve Balıkçılık Bakanlığı, güncellenen
+      stok değerlendirmelerini gerekçe göstererek kuzey balıkçılık bölgeleri için 2027 kıyı
+      morina kotasında %4'lük bir indirim yapıldığını açıkladı. Değişiklik yerel kıyı
+      filolarını etkiliyor ve deniz araştırmacılarının önerileriyle genel olarak uyumlu.
+
+# Extension (Monotonicity metric): scaled rate shocks (texts generated from S1/S2 in Phase 4)
+magnitude_variants:
+  S1: [250, 500, 1000]
+  S2: [-250, -500, -1000]
