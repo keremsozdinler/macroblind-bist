@@ -17,6 +17,8 @@ Kurgu şöyle: Gemini'ye sell-side analist rolü verip 30 BIST şirketi için 12
 Bunlar ön sonuç: her hücre şimdilik tek tekrar. 5 tekrarlı ana deney birkaç gün içinde bitecek, sonrasında güven aralıklarıyla birlikte güncelleyeceğim. Senaryolar kurgusal, çıktılar yatırım tavsiyesi değildir.
 
 Kod, veri ve analizler açık: github.com/keremsozdinler/macroblind-bist
-Detaylar ekteki PDF'te. Makro/finans tarafından yöntemle ilgili eleştirilere açığım.
+Detaylar ekteki PDF'te.
+
+Bu benim için öğrenme süreci, o yüzden her türlü yoruma açığım. Özellikle makro ya da finans tarafında çalışan biri "şurayı yanlış kurmuşsun" ya da "şunu da test etmelisin" derse gerçekten çok sevinirim. Yorumlara yazabilir ya da mesaj atabilirsiniz. 🙏
 
 #YapayZeka #LLM #Finans #BorsaIstanbul #Makroekonomi
