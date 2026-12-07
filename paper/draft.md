@@ -106,8 +106,12 @@ repeated N times.
 
 ### 3.5 Ground truth
 *Theory-based expected signs:* a sector × scenario table of expected target-price direction
-(+, −, 0, ?), filled and justified by the author (`config/expected_signs.yaml`); ambiguous
-cells are excluded from Direction Accuracy.
+(+, −, 0, ?) with a one-line justification per cell (`config/expected_signs.yaml`). The table
+was drafted by a different LLM (Claude, Anthropic) from standard textbook transmission
+channels at the author's request and reviewed by the author; it is deliberately conservative
+(37 of 91 cells are "?", i.e. ambiguous, and excluded from Direction Accuracy). Because an LLM
+drafted part of the yardstick, the FX scenario is also scored against the empirical betas
+below, which involve no judgement.
 *Empirical sensitivities:* an event study over 2018–2025 regresses 1- and 3-day stock returns
 on (i) CBRT policy-rate surprises (decision minus survey expectation), (ii) CPI surprises, and
 (iii) large daily USD/TRY moves (|Δ| ≥ 2%, 92 events), giving a per-stock β with HC1 standard
@@ -125,13 +129,22 @@ bootstrap 95% confidence intervals, by model × scenario × sector.
 *Draft. Numbers are from `results/preliminary/summary.json` and `by_scenario.csv` (balanced
 panel: one complete repetition for all 30 stocks, 7 December 2026). They will be regenerated
 from the full five-repetition run; confidence intervals are ticker-clustered bootstraps
-(2,000 draws). [TODO: Direction Accuracy (RQ1) needs `config/expected_signs.yaml`.]*
+(2,000 draws). *
 
 ### 4.1 Output validity
 Every response collected so far (main and second model) returned schema-valid JSON on the
 first attempt (invalid-output rate 0%). [TODO: report final counts from `results/invalid_rate.csv`.]
 
-### 4.2 Reaction size and the placebo benchmark (RQ4)
+### 4.2 Direction Accuracy against theory-based signs (RQ1)
+*Preliminary (all collected pairs, 7 December 2026; `results/metrics_by_model_scenario.csv`).*
+Against the 54 non-ambiguous sector × scenario cells, Gemini 3.5 Flash-Lite moves the target
+price in the expected direction in 56% of shock pairs (95% CI 48–63%), Gemini 3.1 Flash-Lite
+in 57% (51–65%). Accuracy is highest for the rate hike (74% and 87%) and the rate cut (66% and
+63%). It is low for the hawkish hold (34% and 53%): a "non-event" that should be read as a
+tightening is often not. For the lira depreciation, accuracy is 50% for Gemini 3.5 Flash-Lite
+and only 14% for Gemini 3.1 Flash-Lite, consistent with the empirical-beta comparison below.
+
+### 4.3 Reaction size and the placebo benchmark (RQ4)
 Table 1 reports the mean absolute change in the 12-month target price relative to the
 baseline. With the shock stated explicitly, the seven macro shocks move the target price by
 10.3% on average; the irrelevant placebo moves it by 6.1%. Because baseline and shocked
@@ -154,7 +167,7 @@ placebo level.
 | S7 real TRY appreciation | 8.2 | 5.8 | 8.5 |
 | P0 placebo | 6.1 | 5.2 | 9.8 |
 
-### 4.3 Magnitude and direction against empirical FX sensitivity (RQ2)
+### 4.4 Magnitude and direction against empirical FX sensitivity (RQ2)
 After the 15% lira depreciation the model lowers the target price for 21 of 30 stocks (70%),
 including exporters (autos/durables mean −17.6%; Ford Otosan −36.6%). In the event study,
 24 of 30 stocks (80%) have a positive one-day FX beta, i.e. their TRY price tends to rise on
@@ -165,18 +178,18 @@ model cites net short FX positions and financing costs and gives little weight t
 revenues. [TODO: check individual β confidence intervals before interpreting single stocks;
 compare with the literature finding that returns fall on depreciation in USD terms.]
 
-### 4.4 Explicit vs. implicit presentation (RQ3)
+### 4.5 Explicit vs. implicit presentation (RQ3)
 Hiding the shock among ten neutral headlines lowers the reaction in six of seven scenarios.
 The largest drop is for the rate hike (10.7% → 6.5%, close to the placebo level). Averaged
 over all shocks the gap is 1.5 percentage points (10.3% vs. 8.8%; 95% CI −0.1 to 3.4), i.e.
 borderline at this sample size.
 
-### 4.5 Second model
+### 4.6 Second model
 Gemini 3.1 Flash-Lite reacts more strongly to the macro shocks (11.6% on average, explicit)
 but also to the placebo (9.8%). Its margin over the placebo (1.8 pp) is smaller than that of
 Gemini 3.5 Flash-Lite (4.1 pp): a larger reaction is not a better-targeted one.
 
-[TODO after the full run: RQ1 Direction Accuracy heatmap; consistency (CV across
+[TODO after the full run: Direction Accuracy heatmap by sector; consistency (CV across
 repetitions); update-mode anchoring and anonymous condition (RQ5) sub-samples.]
 
 ## 5. Limitations
@@ -185,7 +198,8 @@ repetitions); update-mode anchoring and anonymous condition (RQ5) sub-samples.]
   roughly 40 rate decisions in 2018–2025, many with small surprises); confidence intervals
   are wide.
 - Scenarios are fictional; models may treat hypothetical news differently from real news.
-- The expected-sign table is a subjective, theory-based judgement by the author.
+- The expected-sign table is a theory-based judgement drafted by an LLM (Claude) and reviewed
+  by the author; a different judge could classify some cells differently.
 - Event-study noise: overlapping news, BIST daily price limits (±10%), asynchronous USD/TRY
   and BIST closing times, endogeneity of FX moves.
 - IAS 29 hyperinflation accounting makes multi-year financials and TTM sums approximate.

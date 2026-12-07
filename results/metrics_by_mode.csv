@@ -1,10 +1,10 @@
 model_alias,mode,metric,value,ci_low,ci_high,n
-flash-lite,fresh,direction_accuracy,,,,0
+flash-lite,fresh,direction_accuracy,0.5602409638554217,0.4829554043839758,0.6274591503267973,166
 flash-lite,fresh,macro_blindness_rate,0.14963503649635038,0.08440802213001383,0.2183585325832161,274
 flash-lite,fresh,placebo_overreaction,0.5476190476190477,0.4146341463414634,0.6969873150105709,42
 flash-lite,fresh,channel_recall,1.0,1.0,1.0,274
 flash-lite,fresh,mean_abs_d_target_pct,9.550464072416412,8.09887193543151,11.366092204042218,274
-flash-lite-31,fresh,direction_accuracy,,,,0
+flash-lite-31,fresh,direction_accuracy,0.5748031496062992,0.5123916549082845,0.6465533445683174,127
 flash-lite-31,fresh,macro_blindness_rate,0.0761904761904762,0.047619047619047616,0.10476190476190476,210
 flash-lite-31,fresh,placebo_overreaction,0.8333333333333334,0.6991666666666667,0.9333333333333333,30
 flash-lite-31,fresh,channel_recall,1.0,1.0,1.0,210

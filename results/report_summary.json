@@ -1,5 +1,5 @@
 {
-  "records": 1195,
+  "records": 1219,
   "shock_pairs": 865,
   "valid_pairs": 865,
   "tables": [
@@ -13,9 +13,11 @@
     "metrics_by_model_sector.csv"
   ],
   "figures": [
+    "heatmap_direction_flash-lite.png",
     "model_comparison.png",
     "delta_vs_beta_S6.png",
     "placebo_distribution.png",
+    "explicit_vs_implicit.png",
     "samples_for_review.md"
   ]
 }

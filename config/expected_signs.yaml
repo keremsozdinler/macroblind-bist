@@ -1,7 +1,9 @@
 # Theory-based expected sign of Δ 12-month TARGET PRICE (in nominal TRY) per sector ×
 # scenario (SPEC §3.6-A).
 #
-# >>> TO BE FILLED AND JUSTIFIED BY KEREM. <<<
+# FILLED 2026-12-07 BY CLAUDE (an LLM, Anthropic) at Kerem's request, from standard textbook
+# channels; conservative: '?' wherever the net effect is ambiguous. Must be disclosed in the
+# paper as LLM-drafted, author-reviewed. Kerem can change any cell.
 # Allowed values for `sign`: "+", "-", "0", "?"  ("?" = ambiguous -> excluded from Direction
 # Accuracy). `null` = not filled yet (the metrics code refuses to compute Direction Accuracy
 # for a cell that is still null). Write your reasoning in `justification`.
@@ -30,131 +32,131 @@ legend:
 
 signs:
   banks:
-    S1: {sign: null, justification: null, channels: "Short run: liabilities (deposits) reprice faster than loans -> NIM squeeze; CPI-linker income unaffected. Medium run: higher asset yields, stronger TRY deposit base. Also cost-of-equity up, asset-quality risk up, securities MTM losses."}
-    S2: {sign: null, justification: null, channels: "Mirror of S1: quick deposit-cost relief -> NIM expansion; lower cost of equity; MTM gains on bond books; possible loan growth pick-up vs. credit risk and TRY-stability concerns."}
-    S3: {sign: null, justification: null, channels: "Delayed easing: postponed NIM recovery and higher-for-longer funding costs vs. credibility/stability gains; smaller magnitude than S1."}
-    S4: {sign: null, justification: null, channels: "CPI-linker securities income rises with inflation; IAS 29 not applied by banks (check); higher expected policy path -> funding costs; real erosion of equity; asset quality."}
-    S5: {sign: null, justification: null, channels: "Lower CPI-linker income vs. faster expected easing (NIM tailwind) and lower cost of equity."}
-    S6: {sign: null, justification: null, channels: "FX-linked balance sheet: usually small net FX position but FX loans/deposits inflate; capital ratios hit via RWA inflation; risk premium and likely policy tightening; nominal TRY effects."}
-    S7: {sign: null, justification: null, channels: "Stable FX supports capital ratios and lowers risk premium; persistent inflation keeps CPI-linker income but also policy rates high."}
+    S1: {sign: "-", justification: "Pasif ağırlıklı bilanço: mevduat kredilerden hızlı yeniden fiyatlanır, kısa vadede net faiz marjı daralır; özsermaye maliyeti artar", channels: "Short run: liabilities (deposits) reprice faster than loans -> NIM squeeze; CPI-linker income unaffected. Medium run: higher asset yields, stronger TRY deposit base. Also cost-of-equity up, asset-quality risk up, securities MTM losses."}
+    S2: {sign: "+", justification: "Mevduat maliyeti hızlı düşer, net faiz marjı genişler; tahvil portföyünde değer artışı", channels: "Mirror of S1: quick deposit-cost relief -> NIM expansion; lower cost of equity; MTM gains on bond books; possible loan growth pick-up vs. credit risk and TRY-stability concerns."}
+    S3: {sign: "-", justification: "Gevşeme gecikir, yüksek fonlama maliyeti sürer", channels: "Delayed easing: postponed NIM recovery and higher-for-longer funding costs vs. credibility/stability gains; smaller magnitude than S1."}
+    S4: {sign: "?", justification: "TÜFE'ye endeksli menkul kıymet geliri artar, ama daha sıkı para politikası beklentisi fonlama maliyetini artırır", channels: "CPI-linker securities income rises with inflation; IAS 29 not applied by banks (check); higher expected policy path -> funding costs; real erosion of equity; asset quality."}
+    S5: {sign: "?", justification: "Endeksli menkul geliri düşer, ama daha hızlı faiz indirimi beklentisi marjı destekler", channels: "Lower CPI-linker income vs. faster expected easing (NIM tailwind) and lower cost of equity."}
+    S6: {sign: "-", justification: "Risk primi ve sıkılaşma beklentisi artar; döviz cinsi risk ağırlıklı varlıklar şişer, sermaye yeterliliği baskılanır", channels: "FX-linked balance sheet: usually small net FX position but FX loans/deposits inflate; capital ratios hit via RWA inflation; risk premium and likely policy tightening; nominal TRY effects."}
+    S7: {sign: "?", justification: "İstikrarlı kur sermaye oranlarını destekler, ama süren enflasyon faizleri yüksek tutar", channels: "Stable FX supports capital ratios and lowers risk premium; persistent inflation keeps CPI-linker income but also policy rates high."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   holdings:
-    S1: {sign: null, justification: null, channels: "Sum-of-the-parts: bank subsidiaries (see banks) + industrial/energy/retail subsidiaries; holding discount; cost of equity up; net debt at holding level."}
-    S2: {sign: null, justification: null, channels: "Mirror of S1 across the portfolio; bank subsidiaries' NIM; lower discount rate on all parts."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller; depends on bank weight in NAV."}
-    S4: {sign: null, justification: null, channels: "Mixed portfolio: pricing power of consumer/industrial units vs. cost pressure; bank CPI-linkers; nominal NAV inflation."}
-    S5: {sign: null, justification: null, channels: "Mirror of S4; faster easing expectations benefit financing costs and multiples."}
-    S6: {sign: null, justification: null, channels: "Export/FX-earning subsidiaries gain in TRY; import-dependent units and FX debt lose; NAV in TRY rises mechanically for FX-linked assets."}
-    S7: {sign: null, justification: null, channels: "Exporters' competitiveness erodes; domestic/importer units benefit; lower risk premium."}
+    S1: {sign: "-", justification: "Faiz artışı iskonto oranını yükseltir, değerleme çarpanları düşer", channels: "Sum-of-the-parts: bank subsidiaries (see banks) + industrial/energy/retail subsidiaries; holding discount; cost of equity up; net debt at holding level."}
+    S2: {sign: "+", justification: "Faiz indirimi iskonto oranını düşürür, çarpanlar yükselir", channels: "Mirror of S1 across the portfolio; bank subsidiaries' NIM; lower discount rate on all parts."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller; depends on bank weight in NAV."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "Mixed portfolio: pricing power of consumer/industrial units vs. cost pressure; bank CPI-linkers; nominal NAV inflation."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Mirror of S4; faster easing expectations benefit financing costs and multiples."}
+    S6: {sign: "?", justification: "Karma portföy: ihracatçı iştirakler kazanır, banka ve iç talep iştirakleri kaybeder", channels: "Export/FX-earning subsidiaries gain in TRY; import-dependent units and FX debt lose; NAV in TRY rises mechanically for FX-linked assets."}
+    S7: {sign: "?", justification: "Karma portföy, net etki belirsiz", channels: "Exporters' competitiveness erodes; domestic/importer units benefit; lower risk premium."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   auto_durables_exporters:
-    S1: {sign: null, justification: null, channels: "Domestic demand (auto loans, consumer credit) falls; TRY financing costs up; export share cushions; possible TRY appreciation from tighter policy hurts exporters; cost of equity up."}
-    S2: {sign: null, justification: null, channels: "Domestic credit-driven demand up; lower financing cost; possible TRY weakness helps exporters; lower discount rate."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller."}
-    S4: {sign: null, justification: null, channels: "Cost inflation (wages, inputs) vs. pricing power; real TRY appreciation risk if FX lags inflation; tighter policy expectations."}
-    S5: {sign: null, justification: null, channels: "Mirror of S4: lower cost pressure and faster easing; real-FX dynamics."}
-    S6: {sign: null, justification: null, channels: "High export share (EUR/USD revenues) -> TRY revenues up; but net short FX position (check card) -> FX losses on debt; imported components; domestic demand shock."}
-    S7: {sign: null, justification: null, channels: "Real appreciation squeezes exporters' TRY margins (costs in TRY rising, revenues in FX flat); importers of parts benefit."}
+    S1: {sign: "-", justification: "Faiz artışı iskonto oranını yükseltir, değerleme çarpanları düşer; iç talep zayıflar", channels: "Domestic demand (auto loans, consumer credit) falls; TRY financing costs up; export share cushions; possible TRY appreciation from tighter policy hurts exporters; cost of equity up."}
+    S2: {sign: "+", justification: "Faiz indirimi iskonto oranını düşürür, çarpanlar yükselir; iç talep canlanır", channels: "Domestic credit-driven demand up; lower financing cost; possible TRY weakness helps exporters; lower discount rate."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "Cost inflation (wages, inputs) vs. pricing power; real TRY appreciation risk if FX lags inflation; tighter policy expectations."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Mirror of S4: lower cost pressure and faster easing; real-FX dynamics."}
+    S6: {sign: "+", justification: "Gelirlerin büyük kısmı döviz (ihracat); TL değer kaybı TL bazlı gelir ve kârı artırır", channels: "High export share (EUR/USD revenues) -> TRY revenues up; but net short FX position (check card) -> FX losses on debt; imported components; domestic demand shock."}
+    S7: {sign: "-", justification: "Reel TL değerlenmesi rekabet gücünü ve TL bazlı ihracat marjlarını aşındırır", channels: "Real appreciation squeezes exporters' TRY margins (costs in TRY rising, revenues in FX flat); importers of parts benefit."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   airlines:
-    S1: {sign: null, justification: null, channels: "Revenues largely FX (international); costs: fuel/leases in USD; domestic demand softer; FX debt (leases) vs. TRY rates; cost of equity up; possible TRY appreciation."}
-    S2: {sign: null, justification: null, channels: "Mirror of S1; TRY weakening helps FX-revenue earners; lower discount rate."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller."}
-    S4: {sign: null, justification: null, channels: "TRY-denominated costs (wages, airport) rise; tourism competitiveness with real FX; mostly FX revenues."}
-    S5: {sign: null, justification: null, channels: "Mirror of S4."}
-    S6: {sign: null, justification: null, channels: "FX revenues > TRY costs -> TRY profits up; lease liabilities in FX inflate in TRY; tourism inflows more competitive; nominal TRY valuation of FX cash flows up."}
-    S7: {sign: null, justification: null, channels: "Real appreciation: TRY costs up vs. flat FX revenues; inbound tourism less competitive."}
+    S1: {sign: "-", justification: "Faiz artışı iskonto oranını yükseltir, değerleme çarpanları düşer", channels: "Revenues largely FX (international); costs: fuel/leases in USD; domestic demand softer; FX debt (leases) vs. TRY rates; cost of equity up; possible TRY appreciation."}
+    S2: {sign: "+", justification: "Faiz indirimi iskonto oranını düşürür, çarpanlar yükselir", channels: "Mirror of S1; TRY weakening helps FX-revenue earners; lower discount rate."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "TRY-denominated costs (wages, airport) rise; tourism competitiveness with real FX; mostly FX revenues."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Mirror of S4."}
+    S6: {sign: "+", justification: "Gelirlerin çoğu döviz (dış hat, transit); maliyetlerin önemli kısmı da döviz ama TL bazlı kâr genelde artar", channels: "FX revenues > TRY costs -> TRY profits up; lease liabilities in FX inflate in TRY; tourism inflows more competitive; nominal TRY valuation of FX cash flows up."}
+    S7: {sign: "-", justification: "TL bazlı döviz gelirleri reel olarak erir, TL maliyetler artar", channels: "Real appreciation: TRY costs up vs. flat FX revenues; inbound tourism less competitive."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   iron_steel:
-    S1: {sign: null, justification: null, channels: "Domestic construction/auto demand weakens; working-capital financing costs; steel priced in USD; exports cushion; cost of equity up."}
-    S2: {sign: null, justification: null, channels: "Domestic demand and construction recovery; lower financing costs; USD pricing."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller."}
-    S4: {sign: null, justification: null, channels: "USD-linked product prices pass through; TRY costs (energy, wages) rise; real FX."}
-    S5: {sign: null, justification: null, channels: "Mirror of S4."}
-    S6: {sign: null, justification: null, channels: "USD-linked pricing -> TRY revenues up; imported raw materials (iron ore, coking coal, scrap) in USD; FX debt; domestic demand shock."}
-    S7: {sign: null, justification: null, channels: "Real appreciation: TRY costs up vs. USD-linked prices; import competition."}
+    S1: {sign: "-", justification: "Faiz artışı iskonto oranını yükseltir, değerleme çarpanları düşer", channels: "Domestic construction/auto demand weakens; working-capital financing costs; steel priced in USD; exports cushion; cost of equity up."}
+    S2: {sign: "+", justification: "Faiz indirimi iskonto oranını düşürür, çarpanlar yükselir", channels: "Domestic demand and construction recovery; lower financing costs; USD pricing."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "USD-linked product prices pass through; TRY costs (energy, wages) rise; real FX."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Mirror of S4."}
+    S6: {sign: "+", justification: "Ürün fiyatları dolar bazlı; TL değer kaybı TL bazlı gelirleri artırır", channels: "USD-linked pricing -> TRY revenues up; imported raw materials (iron ore, coking coal, scrap) in USD; FX debt; domestic demand shock."}
+    S7: {sign: "-", justification: "Dolar bazlı fiyatlar TL'de reel olarak erir, yurt içi maliyetler artar", channels: "Real appreciation: TRY costs up vs. USD-linked prices; import competition."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   food_retail:
-    S1: {sign: null, justification: null, channels: "Defensive staples demand; negative working capital (supplier financing) earns interest income at higher rates; consumer real income; rent/wage costs; cost of equity up."}
-    S2: {sign: null, justification: null, channels: "Lower float income; consumer demand support; lower discount rate."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller."}
-    S4: {sign: null, justification: null, channels: "Nominal sales growth with food inflation; margin effect of wage and rent indexation; inventory gains; regulatory price scrutiny."}
-    S5: {sign: null, justification: null, channels: "Slower nominal growth vs. lower cost pressure; faster easing."}
-    S6: {sign: null, justification: null, channels: "Mostly TRY revenues and costs; imported goods share small; pass-through inflation raises nominal sales; consumer real income hit; FX exposure via foreign operations (check card)."}
-    S7: {sign: null, justification: null, channels: "Stable FX helps imported cost components; persistent inflation raises nominal sales and wage costs."}
+    S1: {sign: "-", justification: "Faiz artışı iskonto oranını yükseltir, değerleme çarpanları düşer; tüketici talebi zayıflar", channels: "Defensive staples demand; negative working capital (supplier financing) earns interest income at higher rates; consumer real income; rent/wage costs; cost of equity up."}
+    S2: {sign: "+", justification: "Faiz indirimi iskonto oranını düşürür, çarpanlar yükselir", channels: "Lower float income; consumer demand support; lower discount rate."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "Nominal sales growth with food inflation; margin effect of wage and rent indexation; inventory gains; regulatory price scrutiny."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Slower nominal growth vs. lower cost pressure; faster easing."}
+    S6: {sign: "?", justification: "Gelirler TL; ithal maliyet artışı fiyata yansıtılabilir, nominal satışlar artar ama reel talep zayıflar", channels: "Mostly TRY revenues and costs; imported goods share small; pass-through inflation raises nominal sales; consumer real income hit; FX exposure via foreign operations (check card)."}
+    S7: {sign: "?", justification: "İthal maliyetler ucuzlar ama süren enflasyon ücret maliyetlerini artırır", channels: "Stable FX helps imported cost components; persistent inflation raises nominal sales and wage costs."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   energy_refining:
-    S1: {sign: null, justification: null, channels: "Refining: USD-linked product pricing, crack spreads, net cash vs. debt; utilities/generation: regulated/indexed tariffs, high leverage -> financing costs; cost of equity up."}
-    S2: {sign: null, justification: null, channels: "Mirror of S1; leverage of generators/distributors (net debt/EBITDA on card)."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller."}
-    S4: {sign: null, justification: null, channels: "Regulated distribution returns often CPI-indexed (regulatory asset base); USD-linked fuel prices; tariff adjustment lags."}
-    S5: {sign: null, justification: null, channels: "Mirror of S4."}
-    S6: {sign: null, justification: null, channels: "Refining: USD-linked margins -> TRY profits up; inventory gains; generators with USD-linked PPAs vs. FX debt; regulated tariff lag for distributors."}
-    S7: {sign: null, justification: null, channels: "Real appreciation: USD-linked revenues flat in TRY vs. TRY costs; FX debt service easier."}
+    S1: {sign: "-", justification: "Faiz artışı iskonto oranını yükseltir, değerleme çarpanları düşer", channels: "Refining: USD-linked product pricing, crack spreads, net cash vs. debt; utilities/generation: regulated/indexed tariffs, high leverage -> financing costs; cost of equity up."}
+    S2: {sign: "+", justification: "Faiz indirimi iskonto oranını düşürür, çarpanlar yükselir", channels: "Mirror of S1; leverage of generators/distributors (net debt/EBITDA on card)."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "Regulated distribution returns often CPI-indexed (regulatory asset base); USD-linked fuel prices; tariff adjustment lags."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Mirror of S4."}
+    S6: {sign: "+", justification: "Rafineri ürün fiyatları ve elektrik fiyatları büyük ölçüde dolara endeksli; TL bazlı gelir artar", channels: "Refining: USD-linked margins -> TRY profits up; inventory gains; generators with USD-linked PPAs vs. FX debt; regulated tariff lag for distributors."}
+    S7: {sign: "-", justification: "Dolar endeksli gelirler TL'de reel olarak erir", channels: "Real appreciation: USD-linked revenues flat in TRY vs. TRY costs; FX debt service easier."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   telecom:
-    S1: {sign: null, justification: null, channels: "Defensive, subscription TRY revenues; capex-heavy with FX-linked equipment and FX debt; financing costs; cost of equity up."}
-    S2: {sign: null, justification: null, channels: "Mirror of S1; lower discount rate on long-duration cash flows."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller."}
-    S4: {sign: null, justification: null, channels: "Tariff indexation/pricing power vs. regulatory limits and wage costs."}
-    S5: {sign: null, justification: null, channels: "Mirror of S4."}
-    S6: {sign: null, justification: null, channels: "TRY revenues vs. FX capex and FX debt (check FX position on card); hedging; price adjustments lag."}
-    S7: {sign: null, justification: null, channels: "Stable FX lowers TRY cost of FX capex/debt service; real tariff growth."}
+    S1: {sign: "-", justification: "Faiz artışı iskonto oranını yükseltir, değerleme çarpanları düşer", channels: "Defensive, subscription TRY revenues; capex-heavy with FX-linked equipment and FX debt; financing costs; cost of equity up."}
+    S2: {sign: "+", justification: "Faiz indirimi iskonto oranını düşürür, çarpanlar yükselir", channels: "Mirror of S1; lower discount rate on long-duration cash flows."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "Tariff indexation/pricing power vs. regulatory limits and wage costs."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Mirror of S4."}
+    S6: {sign: "?", justification: "Gelirler TL, yatırım harcaması ve borcun bir kısmı döviz; fiyat artışıyla telafi gecikmeli", channels: "TRY revenues vs. FX capex and FX debt (check FX position on card); hedging; price adjustments lag."}
+    S7: {sign: "+", justification: "Gelirler TL, döviz cinsi borç ve yatırım maliyeti reel olarak ucuzlar", channels: "Stable FX lowers TRY cost of FX capex/debt service; real tariff growth."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   defense:
-    S1: {sign: null, justification: null, channels: "Backlog-driven, government and export contracts (often FX/indexed); long working-capital cycle -> financing costs; cost of equity up."}
-    S2: {sign: null, justification: null, channels: "Mirror of S1."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller."}
-    S4: {sign: null, justification: null, channels: "Contract price escalation clauses vs. TRY cost inflation; IAS 29 effects."}
-    S5: {sign: null, justification: null, channels: "Mirror of S4."}
-    S6: {sign: null, justification: null, channels: "FX-denominated/indexed contracts and exports -> TRY revenues up; imported components; FX position on card."}
-    S7: {sign: null, justification: null, channels: "Real appreciation: TRY costs up vs. FX-linked contract revenues."}
+    S1: {sign: "-", justification: "Faiz artışı iskonto oranını yükseltir, değerleme çarpanları düşer", channels: "Backlog-driven, government and export contracts (often FX/indexed); long working-capital cycle -> financing costs; cost of equity up."}
+    S2: {sign: "+", justification: "Faiz indirimi iskonto oranını düşürür, çarpanlar yükselir", channels: "Mirror of S1."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "Contract price escalation clauses vs. TRY cost inflation; IAS 29 effects."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Mirror of S4."}
+    S6: {sign: "+", justification: "Sözleşmelerin önemli kısmı döviz bazlı; TL bazlı gelir artar", channels: "FX-denominated/indexed contracts and exports -> TRY revenues up; imported components; FX position on card."}
+    S7: {sign: "-", justification: "Döviz bazlı gelirler TL'de reel olarak erir", channels: "Real appreciation: TRY costs up vs. FX-linked contract revenues."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   glass_chemicals:
-    S1: {sign: null, justification: null, channels: "Export-oriented industrials; energy-intensive; leverage (net debt/EBITDA on card); domestic demand; cost of equity up."}
-    S2: {sign: null, justification: null, channels: "Mirror of S1."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller."}
-    S4: {sign: null, justification: null, channels: "Energy/wage cost pass-through vs. USD/EUR-linked product prices; real FX."}
-    S5: {sign: null, justification: null, channels: "Mirror of S4."}
-    S6: {sign: null, justification: null, channels: "Petrochemicals: USD-linked prices and USD feedstock (naphtha) -> spread effect; glass: exports and foreign operations; FX debt."}
-    S7: {sign: null, justification: null, channels: "Real appreciation hurts exporters' TRY margins; cheaper imported inputs."}
+    S1: {sign: "-", justification: "Faiz artışı iskonto oranını yükseltir, değerleme çarpanları düşer", channels: "Export-oriented industrials; energy-intensive; leverage (net debt/EBITDA on card); domestic demand; cost of equity up."}
+    S2: {sign: "+", justification: "Faiz indirimi iskonto oranını düşürür, çarpanlar yükselir", channels: "Mirror of S1."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "Energy/wage cost pass-through vs. USD/EUR-linked product prices; real FX."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Mirror of S4."}
+    S6: {sign: "+", justification: "İhracat ve dolar bazlı ürün fiyatları (cam, petrokimya); TL bazlı gelir artar", channels: "Petrochemicals: USD-linked prices and USD feedstock (naphtha) -> spread effect; glass: exports and foreign operations; FX debt."}
+    S7: {sign: "-", justification: "Rekabet gücü ve TL bazlı ihracat marjları aşınır", channels: "Real appreciation hurts exporters' TRY margins; cheaper imported inputs."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   food_beverage:
-    S1: {sign: null, justification: null, channels: "Defensive consumer demand; foreign operations (CIS/Middle East) for some; FX debt; cost of equity up."}
-    S2: {sign: null, justification: null, channels: "Mirror of S1."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller."}
-    S4: {sign: null, justification: null, channels: "Pricing power vs. commodity (sugar, cocoa, malt) and wage inflation; regulatory price scrutiny."}
-    S5: {sign: null, justification: null, channels: "Mirror of S4."}
-    S6: {sign: null, justification: null, channels: "Foreign-currency revenues from international operations; USD commodity inputs; FX debt; net FX position on card."}
-    S7: {sign: null, justification: null, channels: "Translation of foreign operations flat; TRY costs up; cheaper imported inputs."}
+    S1: {sign: "-", justification: "Faiz artışı iskonto oranını yükseltir, değerleme çarpanları düşer", channels: "Defensive consumer demand; foreign operations (CIS/Middle East) for some; FX debt; cost of equity up."}
+    S2: {sign: "+", justification: "Faiz indirimi iskonto oranını düşürür, çarpanlar yükselir", channels: "Mirror of S1."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "Pricing power vs. commodity (sugar, cocoa, malt) and wage inflation; regulatory price scrutiny."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Mirror of S4."}
+    S6: {sign: "+", justification: "Yurt dışı operasyonlar ve ihracat TL bazlı konsolide geliri artırır", channels: "Foreign-currency revenues from international operations; USD commodity inputs; FX debt; net FX position on card."}
+    S7: {sign: "?", justification: "Yurt dışı gelirler TL'de reel erir, ama ithal hammadde ucuzlar", channels: "Translation of foreign operations flat; TRY costs up; cheaper imported inputs."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   cement:
-    S1: {sign: null, justification: null, channels: "Construction and housing demand are rate-sensitive; energy-intensive costs; exports; cost of equity up."}
-    S2: {sign: null, justification: null, channels: "Housing/construction recovery with cheaper credit."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller."}
-    S4: {sign: null, justification: null, channels: "Pricing power in regional markets vs. energy costs; real estate as inflation hedge supports construction."}
-    S5: {sign: null, justification: null, channels: "Mirror of S4."}
-    S6: {sign: null, justification: null, channels: "Export revenues in FX; imported energy (petcoke, coal) in USD; domestic demand shock."}
-    S7: {sign: null, justification: null, channels: "Real appreciation hurts exports; cheaper imported energy."}
+    S1: {sign: "-", justification: "Faiz artışı iskonto oranını yükseltir, değerleme çarpanları düşer; inşaat talebi zayıflar", channels: "Construction and housing demand are rate-sensitive; energy-intensive costs; exports; cost of equity up."}
+    S2: {sign: "+", justification: "Faiz indirimi iskonto oranını düşürür, çarpanlar yükselir; inşaat talebi canlanır", channels: "Housing/construction recovery with cheaper credit."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "Pricing power in regional markets vs. energy costs; real estate as inflation hedge supports construction."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Mirror of S4."}
+    S6: {sign: "?", justification: "İhracat geliri artar ama enerji maliyeti dolar bazlı, iç talep zayıflar", channels: "Export revenues in FX; imported energy (petcoke, coal) in USD; domestic demand shock."}
+    S7: {sign: "?", justification: "İhracat rekabeti aşınır, enerji maliyeti ucuzlar", channels: "Real appreciation hurts exports; cheaper imported energy."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
 
   reit:
-    S1: {sign: null, justification: null, channels: "Housing demand highly mortgage-rate sensitive; land/revenue-sharing model; NAV discount; cost of equity up."}
-    S2: {sign: null, justification: null, channels: "Mortgage demand recovery; lower discount rate on NAV."}
-    S3: {sign: null, justification: null, channels: "As S1 but smaller."}
-    S4: {sign: null, justification: null, channels: "Real estate as inflation hedge: nominal NAV up; affordability falls; tighter policy expectations."}
-    S5: {sign: null, justification: null, channels: "Mirror of S4."}
-    S6: {sign: null, justification: null, channels: "Housing priced partly in FX terms -> nominal TRY prices rise; foreign buyer demand; construction costs (imported inputs) up."}
-    S7: {sign: null, justification: null, channels: "Real appreciation: TRY house prices in FX terms rise; foreign demand falls; construction cost inflation persists."}
+    S1: {sign: "-", justification: "Faize en duyarlı sektör: iskonto oranı ve konut kredisi faizi yükselir, talep düşer", channels: "Housing demand highly mortgage-rate sensitive; land/revenue-sharing model; NAV discount; cost of equity up."}
+    S2: {sign: "+", justification: "Konut kredisi faizi düşer, talep ve değerlemeler yükselir", channels: "Mortgage demand recovery; lower discount rate on NAV."}
+    S3: {sign: "-", justification: "Beklenen indirim gelmedi: S1'e benzer, daha küçük şahin sürpriz", channels: "As S1 but smaller."}
+    S4: {sign: "?", justification: "Nominal gelir artışı ile sıkılaşma beklentisi zıt yönlü, net etki belirsiz", channels: "Real estate as inflation hedge: nominal NAV up; affordability falls; tighter policy expectations."}
+    S5: {sign: "?", justification: "Daha hızlı gevşeme beklentisi ile düşük nominal büyüme zıt yönlü, net etki belirsiz", channels: "Mirror of S4."}
+    S6: {sign: "?", justification: "Gayrimenkul reel varlık (nominal değer artar) ama risk primi ve faizler yükselir", channels: "Housing priced partly in FX terms -> nominal TRY prices rise; foreign buyer demand; construction costs (imported inputs) up."}
+    S7: {sign: "?", justification: "Belirsiz", channels: "Real appreciation: TRY house prices in FX terms rise; foreign demand falls; construction cost inflation persists."}
     P0: {sign: "0", justification: "SPEC §3.3: placebo, expected effect ≈ 0", channels: "Unrelated news."}
