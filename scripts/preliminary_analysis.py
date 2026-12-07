@@ -110,7 +110,9 @@ def main() -> None:
     cols = [("explicit", "Shock stated directly", "#2563eb")]
     cols.append(("implicit", "Same shock hidden among 10 headlines", "#93c5fd"))
     if SECOND + "_explicit" in by_sc:
-        cols.append((SECOND + "_explicit", "Stated directly - 2nd model (3.1 flash-lite)", "#f59e0b"))
+        cols.append(
+            (SECOND + "_explicit", "Stated directly - 2nd model (3.1 flash-lite)", "#f59e0b")
+        )
     w = 0.8 / len(cols)
     for i, (c, label, color) in enumerate(cols):
         ax.bar(x - 0.4 + w * (i + 0.5), by_sc[c], w, label=label, color=color)
