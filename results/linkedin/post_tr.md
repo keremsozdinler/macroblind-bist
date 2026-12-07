@@ -1,21 +1,22 @@
-Son birkaç gündür kafamı kurcalayan bir soru vardı: ChatGPT, Gemini gibi modellere "analist" rolü verip hedef fiyat sorduğumuzda, Türkiye'de bir makro şok olunca fikirlerini doğru yönde değiştiriyorlar mı?
+LLM'ler analist gibi kullanıldığında Türkiye'ye özgü makro şokları doğru fiyatlıyor mu? Bunu ölçmek için küçük, açık kaynaklı bir benchmark hazırladım: MacroBlind-BIST.
 
-Merak edip test etmeye karar verdim.
+Kurgu şöyle: Gemini'ye sell-side analist rolü verip 30 BIST şirketi için 12 aylık hedef fiyat, tavsiye ve EPS tahmini istiyorum. Her şirket için önce makro haber olmadan bir baz tahmin alıyorum, sonra aynı bilgiye tek bir makro şok ekleyip tahmini tekrar alıyorum. Ölçtüğüm şey iki tahmin arasındaki fark.
 
-30 BIST şirketi için gerçek finansallardan şirket kartları hazırladım. Modelden önce sakin bir piyasada hedef fiyat istedim, sonra aynı soruyu bir makro haberle tekrar sordum: faiz artışı, enflasyon sürprizi, TL'nin %15 değer kaybetmesi gibi. Bir de kontrol olsun diye hiç alakası olmayan bir haber ekledim: Norveç'te balık kotası değişmiş. 🐟
+7 kurgusal şok kullandım: TCMB'den ±500 bp sürpriz faiz kararı, beklenen indirime rağmen sabit tutma, aylık TÜFE'de ±2 puan sürpriz, TL'de %15 değer kaybı ve reel TL değerlenmesi. Kontrol için bir de placebo haber var: ekonomiyle ilgisi olmayan bir haber (Norveç balık kotası). Modelin tepkilerini, hisselerin 2018–2025 dönemindeki gerçek kur hassasiyetiyle (92 kur şoku üzerinden event study) karşılaştırdım.
 
-İlk sonuçlar beni biraz şaşırttı.
+İlk sonuçlar (Gemini 3.5 Flash-Lite, 30 hisse, tek tekrar):
 
-En çarpıcısı TL şoku oldu. Model, TL %15 değer kaybettiğinde 30 hissenin 21'inde hedef fiyatı düşürdü. Ford Otosan'ı %37 aşağı çekti. Oysa son 8 yılın verisine baktığımda bu hisselerin çoğu dolar sıçradığında TL bazında yükseliyor, özellikle ihracatçılar. Model bilançodaki döviz borcunu görüyor ama döviz gelirini adeta unutuyor.
+• TL şokunda yön hatası: TL %15 değer kaybettiğinde model 30 hissenin 21'inde hedef fiyatı düşürdü (Ford Otosan −%37, Petkim −%35). Event study'de ise 30 hissenin 24'ünün kur betası pozitif, yani dolar/TL sıçradığında TL bazında yükseliyor. Modelin tepkisiyle gerçek kur betası arasındaki Spearman korelasyonu −0,10; anlamlı bir ilişki yok. Gerekçelere bakınca model bilançodaki net döviz açığına odaklanıyor, ihracat gelirlerinin etkisini düşük tartıyor.
 
-İkincisi, gürültü düşündüğümden çok büyük. Norveç balık haberi bile hedef fiyatı ortalama %6 oynattı. Bazı gerçek makro şokların etkisi bundan çok da büyük değil. Yani tek bir yapay zekâ cevabını "analiz" diye okumak gerçekten riskli.
+• Placebo tepkisi yüksek: Ekonomiyle ilgisi olmayan habere bile hedef fiyat ortalama %6,1 değişiyor. Bunun büyük kısmı modelin aynı soruya her seferinde biraz farklı cevap vermesinden (örnekleme varyansı) kaynaklanıyor. Faiz ve TL şokları bu seviyenin belirgin üstünde, ama enflasyon ve sabit tutma senaryolarındaki tepkiler placeboya yakın.
 
-Bir de şunu gördüm: faiz artışını doğrudan söylediğimde model hedef fiyatı %10,7 değiştiriyor, ama aynı haberi 10 sıradan haberin arasına gizlediğimde bu %6,5'e düşüyor. Haber akışının içinde önemli şeyi kaçırabiliyor.
+• Dikkat etkisi: Faiz artışı doğrudan verildiğinde hedef fiyat değişimi %10,7, aynı haber 10 nötr başlığın arasına gizlendiğinde %6,5. Tüm şoklar ortalamasında açık/gizli farkı ise istatistiksel olarak sınırda (%95 güven aralığı sıfıra çok yakın).
 
-Şunu da dürüstçe söyleyeyim: bunlar henüz ön sonuçlar. Her senaryoyu şimdilik bir kez sordum. Asıl deney 5 tekrarla birkaç gün içinde bitecek ve bazı rakamlar değişebilir. Senaryolar kurgusal, burada yazan hiçbir şey yatırım tavsiyesi değil.
+• İkinci model (Gemini 3.1 Flash-Lite) şoklara daha sert tepki veriyor, ama placebo tepkisi de daha yüksek (%9,8). Daha büyük tepki, daha isabetli tepki anlamına gelmiyor.
 
-Bütün kod ve veri açık, isteyen tekrar çalıştırabilir: github.com/keremsozdinler/macroblind-bist
+Bunlar ön sonuç: her hücre şimdilik tek tekrar. 5 tekrarlı ana deney birkaç gün içinde bitecek, sonrasında güven aralıklarıyla birlikte güncelleyeceğim. Senaryolar kurgusal, çıktılar yatırım tavsiyesi değildir.
 
-Detayları ekteki PDF'te topladım. Özellikle makro ve finans tarafından bakan biri "burada şunu atlamışsın" derse çok sevinirim.
+Kod, veri ve analizler açık: github.com/keremsozdinler/macroblind-bist
+Detaylar ekteki PDF'te. Makro/finans tarafından yöntemle ilgili eleştirilere açığım.
 
-#YapayZeka #Finans #BorsaIstanbul #Makroekonomi
+#YapayZeka #LLM #Finans #BorsaIstanbul #Makroekonomi
