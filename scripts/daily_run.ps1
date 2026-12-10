@@ -18,9 +18,16 @@ function Write-Log($msg) { $msg | Out-File $log -Append -Encoding utf8 }
 
 Write-Log "===== $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') start ====="
 # Main model (5 reps, explicit + implicit) and second model (1 rep, explicit + implicit) use
-# separate daily quotas, so they run one after the other without competing.
-& $py -m macroblind run --model flash-lite --scenarios $scen --reps 5 --yes *>&1 | Out-File $log -Append -Encoding utf8
-& $py -m macroblind run --model flash-lite-31 --scenarios $scen --reps 1 --conditions explicit,implicit --yes *>&1 | Out-File $log -Append -Encoding utf8
+# separate daily quotas, so they run at the same time.
+$log2 = Join-Path $root "results\runs\daily_run_second_model.log"
+$second = Start-Process -FilePath $py -ArgumentList "-m macroblind run --model flash-lite-31 --scenarios $scen --reps 1 --conditions explicit,implicit --yes" -WorkingDirectory $root -RedirectStandardOutput $log2 -NoNewWindow -PassThru
+# Several passes: jobs skipped after repeated 503 "high demand" errors are retried by the
+# next pass; once the daily quota is used up each pass stops at once.
+foreach ($pass in 1..4) {
+    Write-Log "----- main model pass $pass -----"
+    & $py -m macroblind run --model flash-lite --scenarios $scen --reps 5 --yes *>&1 | Out-File $log -Append -Encoding utf8
+}
+$second.WaitForExit()
 Write-Log "----- report + analysis + PDF -----"
 & $py -m macroblind report *>&1 | Out-File $log -Append -Encoding utf8
 & $py scripts\preliminary_analysis.py *>&1 | Out-File $log -Append -Encoding utf8

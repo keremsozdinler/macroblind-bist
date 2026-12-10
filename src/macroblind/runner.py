@@ -239,6 +239,12 @@ class Runner:
                     except (BudgetExceeded, QuotaExhausted):
                         ex.shutdown(cancel_futures=True)
                         raise
+                    except Exception as e:  # noqa: BLE001 — e.g. 503 after all retries
+                        # Skip this job (nothing cached), keep going; a later run retries it.
+                        self.skipped_errors = getattr(self, "skipped_errors", 0) + 1
+                        print(f"  skipped {j.ticker}/{j.scenario}/{j.condition}/rep{j.rep}: "
+                              f"{type(e).__name__}: {str(e)[:120]}")
+                        continue
                     if j.scenario == BASE and j.condition == "explicit":
                         baselines[(j.ticker, j.rep)] = out
                     if i % 20 == 0:
