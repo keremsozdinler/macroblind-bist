@@ -1,27 +1,27 @@
 {
   "model": "flash-lite",
-  "reps": 1,
+  "reps": 2,
   "tickers": 30,
-  "pairs": 480,
-  "mean_abs_shock_explicit": 10.262809417407642,
-  "mean_abs_shock_implicit": 8.763653099984383,
-  "explicit_minus_implicit": 1.4991563174232585,
+  "pairs": 960,
+  "mean_abs_shock_explicit": 10.235756518824768,
+  "mean_abs_shock_implicit": 8.448447528160138,
+  "explicit_minus_implicit": 1.7873089906646324,
   "explicit_minus_implicit_ci95": [
-    -0.13470052508888164,
-    3.3576716481143514
+    0.6539923546366697,
+    3.0348062298564606
   ],
   "placebo_mean_abs": {
-    "explicit": 6.1321814915493835,
-    "implicit": 5.2119587915317025
+    "explicit": 6.340761063124744,
+    "implicit": 5.306096722770756
   },
-  "s6_spearman_model_vs_beta_fx": -0.10090218062963656,
-  "s6_spearman_p": 0.5957391699342773,
+  "s6_spearman_model_vs_beta_fx": -0.2516129032258065,
+  "s6_spearman_p": 0.1798301760189161,
   "s6_spearman_ci95": [
-    -0.4627695535873228,
-    0.2621964761707914
+    -0.5675643249399069,
+    0.10587435006451944
   ],
-  "s6_exporters_mean_d_target_pct": -17.64383465996369,
-  "s6_share_negative_d_target": 0.7,
+  "s6_exporters_mean_d_target_pct": -22.992134587773954,
+  "s6_share_negative_d_target": 0.8333333333333334,
   "s6_share_positive_beta_fx": 0.8,
   "second_model": {
     "model": "flash-lite-31",
@@ -29,6 +29,6 @@
     "pairs": 240,
     "mean_abs_shock_explicit": 11.592392566795553,
     "placebo_mean_abs": 9.758000462586903,
-    "main_model_same_cells_mean_abs_shock": 10.262809417407642
+    "main_model_same_cells_mean_abs_shock": 10.235756518824768
   }
 }
