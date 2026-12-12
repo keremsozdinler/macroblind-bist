@@ -1,5 +1,5 @@
 model_alias,condition,mode,cv_pct
-flash-lite,explicit,fresh,5.046350345373795
-flash-lite,implicit,fresh,5.0353834236765715
+flash-lite,explicit,fresh,5.476440684157424
+flash-lite,implicit,fresh,5.784585027404704
 flash-lite-31,explicit,fresh,
 flash-lite-31,implicit,fresh,
