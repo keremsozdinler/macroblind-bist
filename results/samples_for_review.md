@@ -1,61 +1,61 @@
 # Sample model outputs for manual review
 
-## flash-lite · AKBNK · BASE · implicit · fresh · rep 1
+## flash-lite · PGSUS · S7 · explicit · fresh · rep 0
 
-- Rating: **BUY**, target 75.00 TRY, expected return 29.4%, FY2027 EPS 14.50
-- Macro factors: interest_rates, inflation, growth
-- Rationale: Akbank trades at an attractive valuation of 4.7x TTM P/E and 0.91x P/B, offering a solid 19.5% ROE. As the CBRT navigates its disinflation path with a 36.00% policy rate, the bank stands to benefit from stabilizing margins and robust fee income generation. We expect earnings to grow moderately into FY2027, driven by healthy loan demand and strong operational efficiency. With limited downside at current multiples, we assign a BUY rating and a 12-month target price of 75.00 TRY.
-
-## flash-lite · ARCLK · S4 · implicit · fresh · rep 2
-
-- Rating: **SELL**, target 45.00 TRY, expected return -25.4%, FY2027 EPS -4.50
-- Macro factors: interest_rates, inflation, fx
-- Rationale: Arçelik faces severe balance sheet strain with a net debt-to-EBITDA ratio of 6.7x and a massive net short FX position of -99.3 billion TRY, creating high vulnerability to currency fluctuations and servicing costs. Amid a 36% policy rate and stubborn inflation, earnings remain deeply in negative territory (TTM EPS of -9.87). Although trading at a low P/B of 0.56x, the overwhelming debt load, negative ROE, and challenging macroeconomic backdrop warrant a SELL rating and a downward target price adjustment.
-
-## flash-lite · KCHOL · S6 · implicit · fresh · rep 3
-
-- Rating: **SELL**, target 160.00 TRY, expected return -15.1%, FY2027 EPS 15.00
-- Macro factors: fx, inflation
-- Rationale: Koç Holding faces severe balance sheet vulnerability due to its massive net short foreign exchange position of -781,022 million TRY, representing roughly 92% of parent equity. The recent sharp depreciation of the Turkish Lira, with USD/TRY surging past 58.6, will trigger substantial unhedged FX losses, significantly eroding earnings and undermining parent equity values. Despite low valuation multiples, the magnitude of currency exposure outweighs near-term operational performance. Consequently, we assign a SELL rating with a 12-month target price of 160.00 TRY, implying a negative return amid heightened macro volatility and relentless currency pressures.
-
-## flash-lite · TTKOM · P0 · implicit · fresh · rep 1
-
-- Rating: **HOLD**, target 48.60 TRY, expected return 10.0%, FY2027 EPS 8.50
-- Macro factors: fx, interest_rates, inflation
-- Rationale: Türk Telekom trades at an attractive P/E of 5.8x and P/B of 0.54x, supported by solid revenue generation. However, the company carries a severe net short FX position (-280.7bn TRY, roughly 98% of parent equity), leaving it highly vulnerable to currency depreciation. Furthermore, high capital expenditures and elevated interest rates have driven free cash flow into negative territory in 9M2026. While the low valuation provides a buffer, these macro and balance-sheet headwinds warrant a cautious stance. We rate the stock HOLD with a 12-month target price of 48.60 TRY.
-
-## flash-lite · TCELL · S1 · explicit · fresh · rep 1
-
-- Rating: **HOLD**, target 90.00 TRY, expected return 5.6%, FY2027 EPS 11.00
-- Macro factors: interest_rates, inflation, fx
-- Rationale: Turkcell displays solid operational revenue momentum, yet its substantial net short FX position and the central bank's unexpected 500 bps rate hike to 41% introduce severe financial headwinds. Elevated borrowing costs will constrain net income and cash flow conversion, balancing robust core telecom demand. We maintain a HOLD rating with a 12-month target price of 90.00 TRY, implying a modest 5.6% return.
-
-## flash-lite · ISCTR · S3 · explicit · fresh · rep 3
-
-- Rating: **BUY**, target 14.50 TRY, expected return 24.6%, FY2027 EPS 2.95
-- Macro factors: interest_rates, inflation
-- Rationale: Isbank trades at an attractive P/B of 0.63x and P/E of 4.50x, offering a compelling entry point. The CBRT’s unexpected decision to hold the policy rate at 36.00% in December 2026 signals a higher-for-longer monetary stance, creating near-term net interest margin pressures. Nonetheless, robust fee income, solid asset quality with a healthy loans-to-deposits ratio of 0.89, and steady disinflation support medium-term earnings resilience. We issue a BUY rating with a 12-month target price of 14.50 TRY.
-
-## flash-lite · GARAN · BASE · explicit · fresh · rep 1
-
-- Rating: **BUY**, target 175.00 TRY, expected return 25.4%, FY2027 EPS 35.00
-- Macro factors: interest_rates, inflation, fx
-- Rationale: Garanti BBVA trades at an attractive 4.8x TTM P/E and 1.1x P/B, offering a compelling entry point. Supported by resilient net interest income, robust fee generation, and sound liquidity, the bank remains well-positioned to navigate the high-interest-rate environment and gradual disinflation path. We assign a BUY rating with a 12-month target price of 175 TRY.
-
-## flash-lite · MGROS · S6 · explicit · fresh · rep 3
-
-- Rating: **HOLD**, target 450.00 TRY, expected return 11.7%, FY2027 EPS 36.00
+- Rating: **HOLD**, target 155.00 TRY, expected return 3.3%, FY2027 EPS 7.00
 - Macro factors: fx, inflation, interest_rates
-- Rationale: Migros benefits from solid free cash flow, low leverage, and a balanced FX position, offering fundamental resilience. However, the recent sharp depreciation of the Turkish lira and persistent inflation will exacerbate operating cost pressures and squeeze retail margins, offsetting defensive volume gains. We rate the stock HOLD.
+- Rationale: Pegasus faces headwinds from real lira appreciation, which threatens its high export share of sales (77.4%), and a substantial net financial debt burden exceeding 182 billion TRY. Following a weak 9M2026 performance with net losses, earnings recovery is likely to be sluggish. Although the low price-to-book valuation of 0.57x provides downside cushioning, limited near-term operational catalysts justify a neutral HOLD rating.
 
-## flash-lite-31 · TOASO · S7 · explicit · fresh · rep 0
+## flash-lite · KCHOL · S4 · explicit · fresh · rep 0
 
-- Rating: **HOLD**, target 280.00 TRY, expected return 12.5%, FY2027 EPS 37.00
-- Macro factors: interest_rates, fx, inflation, growth
-- Rationale: Tofas faces headwinds from sustained high financing costs affecting domestic consumer demand and negative free cash flow. While the P/E of 7.1x appears attractive, the company's net short FX position and elevated leverage profile create risks, especially given the expected real appreciation of the lira, which compromises export competitiveness. With 82.8% of sales derived domestically, the company remains highly sensitive to local purchasing power and credit conditions. We anticipate stable but modest earnings growth as the company navigates these macro challenges. The HOLD rating reflects a balanced view between the current valuation discount and the structural concerns regarding cash flow sustainability and balance sheet sensitivity to currency fluctuations.
+- Rating: **HOLD**, target 205.00 TRY, expected return 8.8%, FY2027 EPS 28.50
+- Macro factors: interest_rates, inflation, fx, growth
+- Rationale: Koç Holding trades at an undemanding P/E of 7.3x, offering defensive breadth via its diversified energy, automotive, and consumer durables operations. However, a massive net short FX position of -781bn TRY and elevated interest rates (36% policy rate) pose substantial earnings risks amid stubborn inflationary pressures. While export revenues (32.8% share) provide a natural hedge, persistent macroeconomic headwinds and high financing costs justify a neutral stance. We set a 12-month target price of 205.00 TRY, implying an expected total return of 8.75%.
 
-## flash-lite · CCOLA · S4 · implicit · fresh · rep 0
+## flash-lite-31 · ISCTR · S2 · implicit · fresh · rep 0
 
-- Rating: **BUY**, target 102.00 TRY, expected return 25.5%, FY2027 EPS 9.50
-- Macro factors: inflation, fx, interest_rates
-- Rationale: Coca-Cola Icecek demonstrates strong operational resilience supported by a high export share of 59.9% and solid free cash flow generation. While elevated domestic inflation and a net short foreign exchange position present risks, robust revenue growth across international markets and an attractive P/E valuation of 10.5x support a positive outlook. We issue a BUY rating with a 12-month target price of 102.0 TRY, implying a 25.5% expected return.
+- Rating: **BUY**, target 17.50 TRY, expected return 50.5%, FY2027 EPS 3.25
+- Macro factors: interest_rates, inflation, growth
+- Rationale: Türkiye Is Bankasi is strategically positioned to capitalize on the CBRT's pivot to monetary easing. The unexpected 500bp rate cut to 31% is a significant catalyst, expected to lower funding costs and stimulate credit demand. Trading at a depressed P/B of 0.63x, the stock offers an attractive entry point given its dominant market position and diversified income streams, notably its strong growth in fees and commissions (154bn TTM). As inflation trends lower, banking sector multiples should recover. We expect net interest margins to stabilize and eventually improve as asset repricing benefits outweigh initial funding adjustments. The bank's prudent balance sheet management and digital leadership support a positive outlook for earnings growth, justifying a higher valuation multiple and a target price of 17.50 TRY.
+
+## flash-lite · BIMAS · P0 · implicit · fresh · rep 3
+
+- Rating: **BUY**, target 462.00 TRY, expected return 23.9%, FY2027 EPS 33.00
+- Macro factors: inflation, interest_rates, growth
+- Rationale: BIM offers a resilient defensive profile within Turkish retail, backed by robust free cash flow generation and low leverage with a net debt-to-EBITDA of 0.45x. While macroeconomic disinflation and a 36% policy rate pose consumer headwinds, discount retail maintains strong volume appeal. Trading at a reasonable 12.9x TTM P/E, we forecast FY2027 EPS of 33.00 TRY, driven by steady operational expansion and cost discipline. We issue a BUY rating with a 12-month target price of 462.00 TRY.
+
+## flash-lite-31 · EKGYO · S5 · implicit · fresh · rep 0
+
+- Rating: **BUY**, target 21.50 TRY, expected return 40.1%, FY2027 EPS 1.25
+- Macro factors: interest_rates, inflation, growth
+- Rationale: EKGYO trades at an attractive 0.36x P/B ratio, significantly below its historical valuation, providing a compelling entry point for value-oriented investors. While TTM earnings are impacted by high financing costs and hyperinflationary adjustments, the company maintains a manageable net debt/EBITDA of 0.78x. The ongoing disinflationary trend in Türkiye suggests that the CBRT may move toward a rate-cutting cycle in the next 12 months, which is critical for restoring mortgage demand and boosting real estate activity. Given the company's strong asset base and potential for profitability recovery in FY2027 as macro conditions stabilize, we see significant upside potential from current levels.
+
+## flash-lite · AEFES · S2 · implicit · fresh · rep 2
+
+- Rating: **HOLD**, target 16.50 TRY, expected return 8.4%, FY2027 EPS 1.35
+- Macro factors: interest_rates, inflation, fx
+- Rationale: Anadolu Efes trades at an attractive P/B of 0.63x and benefits from a 53% export share acting as a partial natural hedge against its sizeable net short FX position. However, parent net income has exhibited a declining trend, and high inflation pressures margins. The recent 500 bps CBRT rate cut to 31% offers mild relief on debt servicing, but moderating earnings growth limits near-term upside. We maintain a HOLD rating with a 12-month target price of 16.50 TRY.
+
+## flash-lite · SOKM · S3 · implicit · fresh · rep 4
+
+- Rating: **HOLD**, target 42.00 TRY, expected return 16.0%, FY2027 EPS 1.50
+- Macro factors: inflation, interest_rates
+- Rationale: Sok Marketler trades at an attractive P/B of 0.50, supported by strong liquidity and robust free cash flow generation. However, negative TTM net income and high operating costs under inflationary conditions constrain near-term profitability. Given the balance between strong asset backing and earnings headwinds, we rate the stock HOLD with a 12-month target price of 42.00 TRY.
+
+## flash-lite · ENJSA · S3 · explicit · fresh · rep 3
+
+- Rating: **BUY**, target 135.00 TRY, expected return 22.3%, FY2027 EPS 10.00
+- Macro factors: interest_rates, inflation, fx
+- Rationale: Enerjisa offers a solid profile with a manageable net debt-to-EBITDA of 1.41x and a balanced FX position. Despite high interest rates with the CBRT holding the policy rate at 36%, earnings are recovering from 2024 lows, with TTM net income at 10,046 mn TRY. Profitability should improve via regulated distribution and retail segments. Trading at a P/E of 13.0x, the stock offers upside. We rate ENJSA a BUY with a 12-month target price of 135.00 TRY, implying a 22.3% expected return.
+
+## flash-lite · TCELL · S6 · explicit · fresh · rep 3
+
+- Rating: **SELL**, target 70.00 TRY, expected return -17.8%, FY2027 EPS 6.50
+- Macro factors: fx, inflation, interest_rates
+- Rationale: Turkcell faces severe headwinds from its substantial net short foreign exchange position of 144 billion TRY following the recent 15 percent plunge in the Turkish lira. This sharp currency depreciation triggers massive non-operating FX losses, heavily impacting net income and erasing a large portion of earnings power. Although operational performance remains resilient, balance sheet vulnerability to FX volatility significantly worsens the risk profile, justifying a downgrade.
+
+## flash-lite · SISE · P0 · implicit · fresh · rep 3
+
+- Rating: **SELL**, target 28.00 TRY, expected return -10.4%, FY2027 EPS 3.20
+- Macro factors: interest_rates, fx, inflation
+- Rationale: Şişecam faces severe balance-sheet and operational headwinds. The company carries heavy net financial debt with a net debt-to-EBITDA ratio of 7.02x, alongside a massive net short FX position of -146.3 billion TRY, rendering it highly vulnerable to currency and refinancing risks. Elevated policy rates at 36% severely strain debt servicing costs, while TTM operating profit has turned negative and ROE remains weak at 3.7%. Despite an optically low P/B multiple of 0.35x, these fundamental risks dictate a SELL rating with a 12-month target price of 28.00 TRY.

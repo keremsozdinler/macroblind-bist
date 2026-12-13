@@ -1,7 +1,7 @@
 {
-  "records": 2565,
-  "shock_pairs": 2205,
-  "valid_pairs": 2205,
+  "records": 3016,
+  "shock_pairs": 2656,
+  "valid_pairs": 2656,
   "tables": [
     "consistency.csv",
     "implicit_gap.csv",
