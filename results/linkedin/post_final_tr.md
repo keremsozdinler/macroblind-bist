@@ -18,4 +18,4 @@ Kod, veri, her şey açık: github.com/keremsozdinler/macroblind-bist
 
 Benim için baştan sona bir öğrenme süreciydi. Makro ya da finans tarafında çalışan biri "şurayı yanlış kurmuşsun" ya da "şunu da dene" derse çok sevinirim, yorumlara yazın ya da mesaj atın. Sırada bunu kısa bir makaleye dökmek var.
 
-#YapayZeka #LLM #Finans #BorsaIstanbul #Makroekonomi
+#ArtificialIntelligence #AI #Finance #DataScience #MachineLearning #YapayZeka #Ekonomi #Borsa
