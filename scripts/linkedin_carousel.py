@@ -35,7 +35,7 @@ NAMES = {
     "S7": "Reel TL\ndeğerlenmesi",
 }
 FOOT = (
-    "MacroBlind-BIST · ön sonuç · yatırım tavsiyesi değildir · "
+    "MacroBlind-BIST · yatırım tavsiyesi değildir · "
     "github.com/keremsozdinler/macroblind-bist"
 )
 
@@ -48,7 +48,7 @@ def _save(pdf, fig):
     pdf.savefig(fig, facecolor=fig.get_facecolor())
     _count[0] += 1
     if PREVIEW:
-        fig.savefig(Path(PREVIEW) / f"slide_{_count[0]}.png", dpi=60, facecolor=fig.get_facecolor())
+        fig.savefig(Path(PREVIEW) / f"slide_{_count[0]}.png", dpi=int(os.environ.get("CAROUSEL_PREVIEW_DPI", "60")), facecolor=fig.get_facecolor())
     plt.close(fig)
 
 
@@ -97,7 +97,8 @@ def main() -> None:
     beta = beta[(beta["window"] == 1) & (~beta["adjusted"])].set_index("ticker")
     s6 = (
         ex[ex["scenario"] == "S6"]
-        .set_index("ticker")[["d_target_pct"]]
+        .groupby("ticker")[["d_target_pct"]]
+        .mean()  # one point per stock: average over reps
         .join(beta[["beta"]], how="inner")
     )
     rho = spearmanr(s6["beta"], s6["d_target_pct"])[0]
@@ -128,7 +129,7 @@ def main() -> None:
                 f"Gemini 3.5 Flash-Lite · {nr} tekrar · hedef fiyat güncellemeleri",
                 "",
                 "MacroBlind-BIST — açık kaynak benchmark",
-                "Ön sonuçlar · Aralık 2026",
+                f"Sonuçlar ({nr} tekrar) · Aralık 2026" if nr >= 5 else "Ön sonuçlar · Aralık 2026",
             ],
             size=15,
             gap=0.05,
@@ -201,7 +202,7 @@ def main() -> None:
         fig.text(
             0.07,
             0.10,
-            f"Model tepkisi ile gerçek hassasiyet arasında ilişki yok: Spearman ρ = {rho:.2f}.",
+            f"Yön ters, ama anlamlı bir ilişki yok: Spearman ρ = {rho:.2f}.",
             fontsize=11.5,
             color=INK,
         )
@@ -251,7 +252,7 @@ def main() -> None:
         fig.text(
             0.07,
             0.10,
-            "Tüm şoklar ortalamasında fark henüz istatistiksel olarak sınırda.",
+            "Tüm şoklar ortalamasında fark 1,7 puan; istatistiksel olarak anlamlı.",
             fontsize=11.5,
         )
         _save(pdf, fig)
@@ -279,7 +280,7 @@ def main() -> None:
         fig.text(
             0.07,
             0.10,
-            f"Doğrudan söylenen şoklar, aynı 30 hisse, {min(nr, nr2)} tekrar.",
+            f"Doğrudan söylenen şoklar, aynı 30 hisse (3.5: {nr} tekrar, 3.1: {nr2} tekrar).",
             fontsize=11.5,
         )
         _save(pdf, fig)
@@ -291,15 +292,15 @@ def main() -> None:
             0.07,
             0.84,
             [
-                f"• Ön sonuç: ana model {nr} tekrar, ikinci model {nr2} tekrar.",
-                "  5 tekrarlı ana deney 11 Aralık'ta bitecek; rakamlar değişebilir.",
+                f"• Ana model {nr} tekrar (tamamlandı); ikinci model {nr2} tekrar,",
+                "  o karşılaştırma ön sonuç niteliğinde.",
                 "• Senaryolar kurgusal; modeller gerçek haberlere farklı",
                 "  tepki verebilir.",
                 "• Kur hassasiyeti tahminleri gürültülü, güven aralıkları geniş.",
                 "• Ücretsiz Gemini API ile yapıldı (günde 500 istek).",
                 "",
                 "Sırada:",
-                "• 5 tekrarla kesin sonuçlar ve güven aralıkları",
+                "• İkinci model için de 5 tekrar",
                 "• Faiz ve enflasyon şokları için gerçek hassasiyetler",
                 "• Teoriye göre beklenen yönle karşılaştırma",
                 "• Çalışma makalesi (İngilizce)",
