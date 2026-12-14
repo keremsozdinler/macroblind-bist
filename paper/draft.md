@@ -10,9 +10,6 @@
 
 ## Abstract
 
-*Draft — numbers are preliminary (one complete repetition, 7 December 2026) and will be
-replaced by the full five-repetition results.*
-
 Large language models are increasingly used as equity-research assistants, but whether they
 update company views correctly after macroeconomic news is largely untested outside the US.
 We build MacroBlind-BIST, an open benchmark that gives an LLM "sell-side analyst" a fixed
@@ -20,12 +17,14 @@ company card for each of 30 Borsa Istanbul stocks and measures how its 12-month 
 changes when one fictional Turkish macro shock is added: policy-rate surprises, inflation
 surprises, a 15% lira depreciation, real lira appreciation, and an irrelevant placebo. Shocks
 are presented either directly or hidden among ten neutral headlines, and model reactions are
-compared with stocks' empirical FX sensitivities from a 2018–2025 event study. In preliminary
-results for Gemini 3.5 Flash-Lite, the model cuts the target price of 21 of 30 stocks after the
-lira shock although 24 of 30 have positive empirical FX betas in TRY terms; the rank
-correlation between model reactions and betas is −0.10. Placebo news alone moves target
-prices by 6.1% on average, and hiding a rate hike among other headlines lowers the reaction
-from 10.7% to 6.5%. Outputs are not investment advice.
+compared with stocks' empirical FX sensitivities from a 2018–2025 event study. Across 2,700
+responses from Gemini 3.5 Flash-Lite (five repetitions per cell), the model cuts the target
+price of 24 of 30 stocks after the lira shock although 24 of 30 have positive empirical FX
+betas in TRY terms; the rank correlation between model reactions and betas is −0.27 (95% CI
+−0.58 to 0.09). Placebo news alone moves target prices by 6.6% on average, and several macro
+shocks barely exceed this noise floor. Hiding a shock among other headlines lowers the
+reaction by 1.7 percentage points on average (95% CI 0.8 to 2.7). Outputs are not investment
+advice.
 
 ## 1. Introduction
 
@@ -126,71 +125,83 @@ bootstrap 95% confidence intervals, by model × scenario × sector.
 
 ## 4. Results
 
-*Draft. Numbers are from `results/preliminary/summary.json` and `by_scenario.csv` (balanced
-panel: one complete repetition for all 30 stocks, 7 December 2026). They will be regenerated
-from the full five-repetition run; confidence intervals are ticker-clustered bootstraps
-(2,000 draws). *
+*Numbers are from `results/preliminary/summary.json`, `by_scenario.csv` and the report tables
+in `results/` (main model: five complete repetitions for all 30 stocks, collected 6–14
+December 2026; second model: one repetition, 7–8 December 2026). Confidence intervals are
+ticker-clustered bootstraps (2,000 draws).*
 
 ### 4.1 Output validity
-Every response collected so far (main and second model) returned schema-valid JSON on the
-first attempt (invalid-output rate 0%). [TODO: report final counts from `results/invalid_rate.csv`.]
+All 2,700 main-model responses and all 540 second-model responses returned schema-valid
+JSON (invalid-output rate 0%; `results/invalid_rate.csv`).
 
 ### 4.2 Direction Accuracy against theory-based signs (RQ1)
-*Preliminary (all collected pairs, 7 December 2026; `results/metrics_by_model_scenario.csv`).*
+*Source: `results/metrics_by_model.csv`, `metrics_by_model_scenario.csv`.*
 Against the 54 non-ambiguous sector × scenario cells, Gemini 3.5 Flash-Lite moves the target
-price in the expected direction in 56% of shock pairs (95% CI 48–63%), Gemini 3.1 Flash-Lite
-in 57% (51–65%). Accuracy is highest for the rate hike (74% and 87%) and the rate cut (66% and
-63%). It is low for the hawkish hold (34% and 53%): a "non-event" that should be read as a
-tightening is often not. For the lira depreciation, accuracy is 50% for Gemini 3.5 Flash-Lite
-and only 14% for Gemini 3.1 Flash-Lite, consistent with the empirical-beta comparison below.
+price in the expected direction in 56% of explicit shock pairs (95% CI 51–62%, n = 635);
+Gemini 3.1 Flash-Lite (one repetition) in 57% (51–65%). Accuracy is highest for the rate hike
+(75% and 87%), followed by the rate cut (63% and 63%) and real lira appreciation (64% and
+56%). It is low for the hawkish hold (46% and 53%): a "non-event" that should be read as a
+tightening often is not. It is lowest for the lira depreciation (30% and 14%), i.e. below
+chance, consistent with the empirical-beta comparison below. When the shock is hidden among
+ten headlines, accuracy of Gemini 3.5 Flash-Lite falls to 48% (42–53%).
 
 ### 4.3 Reaction size and the placebo benchmark (RQ4)
 Table 1 reports the mean absolute change in the 12-month target price relative to the
 baseline. With the shock stated explicitly, the seven macro shocks move the target price by
-10.3% on average; the irrelevant placebo moves it by 6.1%. Because baseline and shocked
+9.9% on average; the irrelevant placebo moves it by 6.6%. Because baseline and shocked
 answers are independent samples, part of every change is sampling variation; the placebo
-row is therefore the relevant noise floor. Only the policy-rate moves (S1 10.7%, S2 11.4%)
-and the lira depreciation (S6 17.0%) are clearly above it; the surprise hold (S3 7.7%), the
-CPI surprises (S4 7.8%, S5 9.0%) and real lira appreciation (S7 8.2%) are close to the
-placebo level.
+row is therefore the relevant noise floor. The policy-rate moves (S1 10.8%, S2 9.3%), real
+lira appreciation (S7 9.8%) and above all the lira depreciation (S6 18.3%) are clearly above
+it; the surprise hold (S3 6.9%) and the CPI surprises (S4 7.2%, S5 7.4%) are close to the
+placebo level. Repetitions of the same prompt differ by a coefficient of variation of about
+6% in the target price (`results/consistency.csv`).
 
 *Table 1. Mean |Δ target price| (%), Gemini 3.5 Flash-Lite unless noted.*
 
 | Scenario | Explicit | Implicit (among 10 headlines) | Gemini 3.1 Flash-Lite, explicit |
 |---|---|---|---|
-| S1 +500 bp hike | 10.7 | 6.5 | 11.6 |
-| S2 −500 bp cut | 11.4 | 11.7 | 9.8 |
-| S3 hold vs. expected cut | 7.7 | 7.5 | 10.3 |
-| S4 CPI +2 pp | 7.8 | 7.2 | 9.1 |
-| S5 CPI −2 pp | 9.0 | 6.4 | 11.3 |
-| S6 TRY −15% | 17.0 | 16.2 | 20.7 |
-| S7 real TRY appreciation | 8.2 | 5.8 | 8.5 |
-| P0 placebo | 6.1 | 5.2 | 9.8 |
+| S1 +500 bp hike | 10.8 | 7.8 | 11.6 |
+| S2 −500 bp cut | 9.3 | 9.1 | 9.8 |
+| S3 hold vs. expected cut | 6.9 | 6.6 | 10.3 |
+| S4 CPI +2 pp | 7.2 | 6.6 | 9.1 |
+| S5 CPI −2 pp | 7.4 | 6.3 | 11.3 |
+| S6 TRY −15% | 18.3 | 14.9 | 20.7 |
+| S7 real TRY appreciation | 9.8 | 6.5 | 8.5 |
+| P0 placebo | 6.6 | 5.7 | 9.8 |
+
+*Gemini 3.5 Flash-Lite: mean over five repetitions; Gemini 3.1 Flash-Lite: one repetition.*
 
 ### 4.4 Magnitude and direction against empirical FX sensitivity (RQ2)
-After the 15% lira depreciation the model lowers the target price for 21 of 30 stocks (70%),
-including exporters (autos/durables mean −17.6%; Ford Otosan −36.6%). In the event study,
+After the 15% lira depreciation the model lowers the average (over five repetitions) target
+price for 24 of 30 stocks (80%), including exporters (autos/durables mean −18.8%; Ford Otosan
+−27.1%) and holdings (−32.0%). In the event study,
 24 of 30 stocks (80%) have a positive one-day FX beta, i.e. their TRY price tends to rise on
 large USD/TRY jumps. The Spearman correlation between the model's S6 reaction and the
-empirical beta is −0.10 (95% CI −0.46 to 0.26), so the model's cross-section of reactions is
-unrelated to observed FX sensitivity. The rationales point to a balance-sheet channel: the
+empirical beta is −0.27 (95% CI −0.58 to 0.09; p = 0.15). The sign is the opposite of what
+the event study implies, but with 30 stocks the correlation is not statistically different
+from zero: the model's cross-section of reactions is at best unrelated to observed FX
+sensitivity. The rationales point to a balance-sheet channel: the
 model cites net short FX positions and financing costs and gives little weight to FX-linked
 revenues. [TODO: check individual β confidence intervals before interpreting single stocks;
 compare with the literature finding that returns fall on depreciation in USD terms.]
 
 ### 4.5 Explicit vs. implicit presentation (RQ3)
-Hiding the shock among ten neutral headlines lowers the reaction in six of seven scenarios.
-The largest drop is for the rate hike (10.7% → 6.5%, close to the placebo level). Averaged
-over all shocks the gap is 1.5 percentage points (10.3% vs. 8.8%; 95% CI −0.1 to 3.4), i.e.
-borderline at this sample size.
+Hiding the shock among ten neutral headlines lowers the reaction in all seven scenarios.
+The largest drops are for the lira depreciation (18.3% → 14.9%), real lira appreciation
+(9.8% → 6.5%) and the rate hike (10.8% → 7.8%). Averaged over all shocks the gap is 1.7
+percentage points (9.9% vs. 8.2%; 95% CI 0.8 to 2.7), statistically different from zero. The
+gap was borderline with one repetition (1.5 pp, CI −0.1 to 3.4) and became significant as
+repetitions reduced sampling noise. Hidden shocks are also read in the expected direction
+less often (48% vs. 56%; Section 4.2).
 
 ### 4.6 Second model
-Gemini 3.1 Flash-Lite reacts more strongly to the macro shocks (11.6% on average, explicit)
-but also to the placebo (9.8%). Its margin over the placebo (1.8 pp) is smaller than that of
-Gemini 3.5 Flash-Lite (4.1 pp): a larger reaction is not a better-targeted one.
+Gemini 3.1 Flash-Lite (one repetition) reacts more strongly to the macro shocks (11.6% on
+average, explicit) but also to the placebo (9.8%). Its margin over the placebo (1.8 pp) is
+smaller than that of Gemini 3.5 Flash-Lite (3.4 pp): a larger reaction is not a
+better-targeted one. With a single repetition this comparison is preliminary.
 
-[TODO after the full run: Direction Accuracy heatmap by sector; consistency (CV across
-repetitions); update-mode anchoring and anonymous condition (RQ5) sub-samples.]
+[TODO: Direction Accuracy heatmap by sector; update-mode anchoring and anonymous condition
+(RQ5) sub-samples; second model with five repetitions.]
 
 ## 5. Limitations
 
