@@ -1,23 +1,21 @@
-MacroBlind-BIST deneyi tamamlandı. ✅
+Bitti! 🎉 Günlerdir uğraştığım MacroBlind-BIST deneyi sonunda tamamlandı.
 
-Soru basitti: LLM'ler sell-side analist gibi kullanıldığında Türkiye'ye özgü makro şokları doğru fiyatlıyor mu?
+Merak ettiğim şey şuydu: Yapay zekâya "analist" rolü verip Türkiye'ye özgü bir makro haber verince, hisseler hakkındaki fikrini doğru yönde değiştiriyor mu?
 
-Kurgu: Gemini 3.5 Flash-Lite'a 30 BIST şirketi için 12 aylık hedef fiyat sordum. Önce makro haber olmadan baz tahmin aldım, sonra tek bir kurgusal şok ekleyip tahmini tekrar aldım: ±500 bp sürpriz faiz, sabit tutma, ±2 puan TÜFE sürprizi, TL'de %15 değer kaybı, reel TL değerlenmesi. Kontrol olarak bir de ekonomiyle ilgisiz bir placebo haber var. Her şok hem açıkça hem de 10 nötr başlığın arasına gizlenerek verildi, her hücre 5 kez tekrarlandı. Toplam 2.700 model cevabı.
+Bunu test etmek için Gemini'ye 30 BIST şirketi için hedef fiyat sordum. Önce hiçbir haber vermeden, sonra tek bir kurgusal haberle: sürpriz faiz kararı, enflasyon sürprizi, TL'de %15 değer kaybı gibi. Bir de kontrol amaçlı, ekonomiyle hiç alakası olmayan bir haber ekledim (Norveç balık kotası 🐟). Her şeyi 5 kez tekrarladım, toplamda 2.700 cevap çıktı. Hepsi ücretsiz API ile, günde 500 soru sınırına takıla takıla. 😅
 
-Final sonuçlar:
+Beni en çok şaşırtan üç şey:
 
-• TL şokunu ters okuyor. TL %15 değer kaybettiğinde model 30 hissenin 24'ünde hedef fiyatı düşürdü. 2018–2025 event study'sinde ise 30 hissenin 24'ü dolar/TL sıçradığında TL bazında yükseliyor. Model tepkisi ile gerçek kur betası arasındaki Spearman korelasyonu −0,27 (p≈0,15): yön ters, ama 30 hisseyle istatistiksel olarak anlamlı değil. Gerekçelerde model net döviz açığına odaklanıyor, ihracat gelirlerini düşük tartıyor.
+📉 TL'yi ters okuyor. TL %15 değer kaybettiğinde model 30 hissenin 24'ünde hedef fiyatı düşürdü. Oysa 2018–2025 verisine göre bu hisselerin 24'ü kur sıçradığında TL bazında yükseliyor. Model borç tarafına bakıyor, ihracat gelirlerini pek hesaba katmıyor. (Korelasyon −0,27; yön ters, ama 30 hisseyle istatistiksel olarak kesin değil.)
 
-• Gizlenen haber daha az fiyatlanıyor. Aynı şok başlıklar arasına gizlendiğinde tepki ortalama 1,7 puan küçülüyor (%95 GA 0,8–2,7). Faiz artışında fark daha belirgin: %10,8'e karşı %7,8.
+🙈 Haberi gizleyince daha az tepki veriyor. Aynı haberi 10 sıradan başlığın arasına saklayınca tepki ortalama 1,7 puan küçülüyor. Yani bir insan analist gibi o da "gözden kaçırabiliyor".
 
-• Gürültü tabanı yüksek. Ekonomiyle ilgisiz habere bile hedef fiyat ortalama %6,6 değişiyor. Faiz ve TL şokları bu seviyenin belirgin üstünde, ama enflasyon ve sabit tutma senaryolarındaki tepkiler placeboya yakın; yani bu şoklarda "tepki" ile gürültüyü ayırt etmek zor.
+🎲 Gürültü düşündüğümden büyük. Balık kotası haberine bile hedef fiyat ortalama %6,6 oynuyor. Enflasyon gibi bazı şoklara verdiği tepki bu seviyeden pek farklı değil. Tek bir yapay zekâ cevabını "analiz" diye okumak bu yüzden riskli.
 
-Kısacası: model makro haberi fark ediyor ama yönünü her zaman doğru okumuyor, haber dikkat çekmediğinde daha az tepki veriyor ve tepkisinin bir kısmı zaten gürültü.
+Tabii sınırları var: senaryolar kurgusal, tek model ailesi, 30 hisse. Yatırım tavsiyesi değildir. 🙂
 
-Sınırlar: Tek model ailesi, kurgusal senaryolar, 30 hisse. İkinci model (Gemini 3.1 Flash-Lite) karşılaştırması tek tekrarla sınırlı. Çıktılar yatırım tavsiyesi değildir.
+Kod, veri, her şey açık: github.com/keremsozdinler/macroblind-bist
 
-Kod, veri ve tüm analizler açık: github.com/keremsozdinler/macroblind-bist
-
-Bu benim için bir öğrenme projesiydi ve buraya kadar getirebildiğim için mutluyum. Makro ya da finans tarafında çalışan biri "şurayı yanlış kurmuşsun" ya da "şunu da test et" derse çok sevinirim. Sıradaki adım sonuçları kısa bir makaleye dökmek. 🙏
+Benim için baştan sona bir öğrenme süreciydi ve buraya kadar getirebildiğim için gerçekten mutluyum. Makro ya da finans tarafında çalışan biri "şurayı yanlış kurmuşsun" ya da "şunu da dene" derse çok sevinirim, yorumlara yazın ya da mesaj atın. Sırada bunu kısa bir makaleye dökmek var. 🙏
 
 #YapayZeka #LLM #Finans #BorsaIstanbul #Makroekonomi
